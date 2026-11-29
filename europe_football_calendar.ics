@@ -1673,7 +1673,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882726@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:⚽ La Liga : Alavés [#9] - FC Barcelone [#1] — horaire à confi
+SUMMARY:⚽ La Liga : Alavés [#8] - FC Barcelone [#1] — horaire à confi
  rmer
 DESCRIPTION:Disney+
 LOCATION:Mendizorrotza\, Vitoria-Gasteiz — Alavés
@@ -1681,12 +1681,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882726
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"alaves": "#9"\, "barcelona": "#1"}
+X-EU-RANKS:{"alaves": "#8"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261122T195818Z
-LAST-MODIFIED:20261122T195818Z
-SEQUENCE:13
+DTSTAMP:20261129T075735Z
+LAST-MODIFIED:20261129T075735Z
+SEQUENCE:14
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270127T200000Z@sports-us-bein-calendar
@@ -1927,7 +1927,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882678@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:⚽ La Liga : Sevilla [#8] - Real Madrid [#3] — horaire à confir
+SUMMARY:⚽ La Liga : Sevilla [#9] - Real Madrid [#3] — horaire à confir
  mer
 DESCRIPTION:Disney+
 LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
@@ -1935,12 +1935,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882678
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"sevilla": "#8"\, "real madrid": "#3"}
+X-EU-RANKS:{"sevilla": "#9"\, "real madrid": "#3"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261128T203503Z
-LAST-MODIFIED:20261128T203503Z
-SEQUENCE:12
+DTSTAMP:20261129T075735Z
+LAST-MODIFIED:20261129T075735Z
+SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882681@sports-us-bein-calendar
@@ -2345,7 +2345,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882632@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:⚽ La Liga : FC Barcelone [#1] - Sevilla [#8] — horaire à confi
+SUMMARY:⚽ La Liga : FC Barcelone [#1] - Sevilla [#9] — horaire à confi
  rmer
 DESCRIPTION:Disney+
 LOCATION:Spotify Camp Nou\, Barcelone
@@ -2353,12 +2353,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882632
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"barcelona": "#1"\, "sevilla": "#8"}
+X-EU-RANKS:{"barcelona": "#1"\, "sevilla": "#9"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261128T203503Z
-LAST-MODIFIED:20261128T203503Z
-SEQUENCE:9
+DTSTAMP:20261129T075735Z
+LAST-MODIFIED:20261129T075735Z
+SEQUENCE:10
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884557@sports-us-bein-calendar
@@ -2497,7 +2497,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882615@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:⚽ La Liga : Atlético de Madrid [#2] - Sevilla [#8] — horaire 
+SUMMARY:⚽ La Liga : Atlético de Madrid [#2] - Sevilla [#9] — horaire 
  à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -2505,12 +2505,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882615
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#2"\, "sevilla": "#8"}
+X-EU-RANKS:{"atletico madrid": "#2"\, "sevilla": "#9"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261128T203503Z
-LAST-MODIFIED:20261128T203503Z
-SEQUENCE:11
+DTSTAMP:20261129T075735Z
+LAST-MODIFIED:20261129T075735Z
+SEQUENCE:12
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882597@sports-us-bein-calendar
@@ -2630,7 +2630,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882596@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:⚽ La Liga : Atlético de Madrid [#2] - Alavés [#9] — horaire 
+SUMMARY:⚽ La Liga : Atlético de Madrid [#2] - Alavés [#8] — horaire 
  à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -2638,12 +2638,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882596
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#2"\, "alaves": "#9"}
+X-EU-RANKS:{"atletico madrid": "#2"\, "alaves": "#8"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261128T203503Z
-LAST-MODIFIED:20261128T203503Z
-SEQUENCE:16
+DTSTAMP:20261129T075735Z
+LAST-MODIFIED:20261129T075735Z
+SEQUENCE:17
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884538@sports-us-bein-calendar
@@ -2838,7 +2838,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882566@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:⚽ La Liga : Alavés [#9] - Real Madrid [#3] — horaire à confir
+SUMMARY:⚽ La Liga : Alavés [#8] - Real Madrid [#3] — horaire à confir
  mer
 DESCRIPTION:Disney+
 LOCATION:Mendizorrotza\, Vitoria-Gasteiz — Alavés
@@ -2846,12 +2846,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882566
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"alaves": "#9"\, "real madrid": "#3"}
+X-EU-RANKS:{"alaves": "#8"\, "real madrid": "#3"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261128T203503Z
-LAST-MODIFIED:20261128T203503Z
-SEQUENCE:17
+DTSTAMP:20261129T075735Z
+LAST-MODIFIED:20261129T075735Z
+SEQUENCE:18
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882548@sports-us-bein-calendar
