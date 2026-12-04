@@ -4281,6 +4281,36 @@ LAST-MODIFIED:20261203T073433Z
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:nfl-20261213-cincinnati-bengals-kansas-city-chiefs@sports-us-bein-calen
+ dar
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:🏈 NFL : Cincinnati Bengals [8W/3L] - Kansas City Chiefs [9W/3L]
+DESCRIPTION:beIN SPORTS 1
+LOCATION:Paycor Stadium\, Cincinnati
+URL:https://tv-sports.fr/cincinnati-bengals-kansas-city-chiefs-tv-x1182470
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTAMP:20261204T075844Z
+LAST-MODIFIED:20261204T075844Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261213-los-angeles-rams-san-francisco-49ers@sports-us-bein-calend
+ ar
+DTSTART:20261213T213000Z
+DTEND:20261214T003000Z
+SUMMARY:🏈 NFL : San Francisco 49ers [10W/1L] - Los Angeles Rams [7W/5L]
+DESCRIPTION:beIN SPORTS 1
+LOCATION:Levi's Stadium\, Santa Clara — San Francisco 49ers
+URL:https://tv-sports.fr/san-francisco-49ers-los-angeles-rams-tv-x1182471
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTAMP:20261204T075844Z
+LAST-MODIFIED:20261204T075844Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:nfl-20261214-buffalo-bills-green-bay-packers@sports-us-bein-calendar
 DTSTART:20261214T011500Z
 DTEND:20261214T041500Z
@@ -4301,14 +4331,14 @@ DTSTART:20261215T011500Z
 DTEND:20261215T051500Z
 SUMMARY:🏈 NFL : Jacksonville Jaguars [8W/3L] - Pittsburgh Steelers [7W/4
  L]
-DESCRIPTION:beIN SPORTS (chaîne à confirmer)
+DESCRIPTION:beIN SPORTS 2
 LOCATION:EverBank Stadium\, Jacksonville
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:16
+DTSTAMP:20261204T075853Z
+LAST-MODIFIED:20261204T075853Z
+SEQUENCE:17
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261218-los-angeles-chargers-san-francisco-49ers@sports-us-bein-ca
@@ -4358,16 +4388,16 @@ UID:nfl-20261222-kansas-city-chiefs-new-england-patriots@sports-us-bein-cal
  endar
 DTSTART:20261222T011500Z
 DTEND:20261222T051500Z
-SUMMARY:🏈 NFL : Kansas City Chiefs [8W/3L] - New England Patriots [6W/5L
+SUMMARY:🏈 NFL : Kansas City Chiefs [9W/3L] - New England Patriots [6W/5L
  ]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:GEHA Field at Arrowhead Stadium\, Kansas City
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:21
+DTSTAMP:20261204T075853Z
+LAST-MODIFIED:20261204T075853Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261225-houston-texans-philadelphia-eagles@sports-us-bein-calendar
