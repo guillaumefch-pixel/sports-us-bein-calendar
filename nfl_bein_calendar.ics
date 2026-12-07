@@ -1363,15 +1363,15 @@ UID:nfl-20261211-minnesota-vikings-new-england-patriots@sports-us-bein-cale
  ndar
 DTSTART:20261211T011500Z
 DTEND:20261211T051500Z
-SUMMARY:🏈 NFL : New England Patriots [6W/5L] - Minnesota Vikings [8W/3L]
+SUMMARY:🏈 NFL : New England Patriots [7W/5L] - Minnesota Vikings [9W/3L]
 DESCRIPTION:beIN SPORTS 2
 LOCATION:Gillette Stadium\, Foxborough — New England Patriots
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261202T024632Z
-LAST-MODIFIED:20261202T024632Z
-SEQUENCE:21
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-redzone-20261213@sports-us-bein-calendar
@@ -1391,76 +1391,76 @@ UID:nfl-20261213-cincinnati-bengals-kansas-city-chiefs@sports-us-bein-calen
  dar
 DTSTART:20261213T180000Z
 DTEND:20261213T210000Z
-SUMMARY:🏈 NFL : Cincinnati Bengals [8W/3L] - Kansas City Chiefs [9W/3L]
+SUMMARY:🏈 NFL : Cincinnati Bengals [8W/4L] - Kansas City Chiefs [9W/3L]
 DESCRIPTION:beIN SPORTS 1
 LOCATION:Paycor Stadium\, Cincinnati
 URL:https://tv-sports.fr/cincinnati-bengals-kansas-city-chiefs-tv-x1182470
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261204T075844Z
-LAST-MODIFIED:20261204T075844Z
-SEQUENCE:0
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261213-los-angeles-rams-san-francisco-49ers@sports-us-bein-calend
  ar
 DTSTART:20261213T213000Z
 DTEND:20261214T003000Z
-SUMMARY:🏈 NFL : San Francisco 49ers [10W/1L] - Los Angeles Rams [7W/5L]
+SUMMARY:🏈 NFL : San Francisco 49ers [11W/1L] - Los Angeles Rams [7W/5L]
 DESCRIPTION:beIN SPORTS 1
 LOCATION:Levi's Stadium\, Santa Clara — San Francisco 49ers
 URL:https://tv-sports.fr/san-francisco-49ers-los-angeles-rams-tv-x1182471
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261204T075844Z
-LAST-MODIFIED:20261204T075844Z
-SEQUENCE:0
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261214-buffalo-bills-green-bay-packers@sports-us-bein-calendar
 DTSTART:20261214T011500Z
 DTEND:20261214T041500Z
-SUMMARY:🏈 NFL : Green Bay Packers [6W/5L] - Buffalo Bills [10W/1L]
+SUMMARY:🏈 NFL : Green Bay Packers [7W/5L] - Buffalo Bills [10W/2L]
 DESCRIPTION:beIN SPORTS 1
 LOCATION:Lambeau Field\, Green Bay
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261203T073433Z
-LAST-MODIFIED:20261203T073433Z
-SEQUENCE:21
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261215-jacksonville-jaguars-pittsburgh-steelers@sports-us-bein-ca
  lendar
 DTSTART:20261215T011500Z
 DTEND:20261215T051500Z
-SUMMARY:🏈 NFL : Jacksonville Jaguars [8W/3L] - Pittsburgh Steelers [7W/4
+SUMMARY:🏈 NFL : Jacksonville Jaguars [8W/4L] - Pittsburgh Steelers [8W/4
  L]
 DESCRIPTION:beIN SPORTS 2
 LOCATION:EverBank Stadium\, Jacksonville
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261204T075853Z
-LAST-MODIFIED:20261204T075853Z
-SEQUENCE:17
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:18
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261218-los-angeles-chargers-san-francisco-49ers@sports-us-bein-ca
  lendar
 DTSTART:20261218T011500Z
 DTEND:20261218T051500Z
-SUMMARY:🏈 NFL : Los Angeles Chargers [1W/10L] - San Francisco 49ers [10W
+SUMMARY:🏈 NFL : Los Angeles Chargers [1W/11L] - San Francisco 49ers [11W
  /1L]
-DESCRIPTION:beIN SPORTS (chaîne à confirmer)
+DESCRIPTION:beIN SPORTS 2
 LOCATION:SoFi Stadium\, Inglewood — Los Angeles Chargers
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:17
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:18
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-redzone-20261220@sports-us-bein-calendar
@@ -1479,74 +1479,74 @@ BEGIN:VEVENT
 UID:nfl-20261221-detroit-lions-minnesota-vikings@sports-us-bein-calendar
 DTSTART:20261221T012000Z
 DTEND:20261221T052000Z
-SUMMARY:🏈 NFL : Minnesota Vikings [8W/3L] - Detroit Lions [8W/3L]
+SUMMARY:🏈 NFL : Minnesota Vikings [9W/3L] - Detroit Lions [9W/3L]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:U.S. Bank Stadium\, Minneapolis — Minnesota Vikings
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:20
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:21
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261222-kansas-city-chiefs-new-england-patriots@sports-us-bein-cal
  endar
 DTSTART:20261222T011500Z
 DTEND:20261222T051500Z
-SUMMARY:🏈 NFL : Kansas City Chiefs [9W/3L] - New England Patriots [6W/5L
+SUMMARY:🏈 NFL : Kansas City Chiefs [9W/3L] - New England Patriots [7W/5L
  ]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:GEHA Field at Arrowhead Stadium\, Kansas City
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261204T075853Z
-LAST-MODIFIED:20261204T075853Z
-SEQUENCE:22
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261225-houston-texans-philadelphia-eagles@sports-us-bein-calendar
 DTSTART:20261225T011500Z
 DTEND:20261225T051500Z
-SUMMARY:🏈 NFL : Philadelphia Eagles [4W/7L] - Houston Texans [5W/6L]
+SUMMARY:🏈 NFL : Philadelphia Eagles [4W/8L] - Houston Texans [5W/7L]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Lincoln Financial Field\, Philadelphia
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:19
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:20
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-netflix-2026-bears-packers@sports-us-bein-calendar
 DTSTART:20261225T180000Z
 DTEND:20261225T220000Z
-SUMMARY:🔥🔥🔥 🏈 NFL : Chicago Bears [9W/2L] - Green Bay Packers [
- 6W/5L]
+SUMMARY:🔥🔥🔥 🏈 NFL : Chicago Bears [10W/2L] - Green Bay Packers 
+ [7W/5L]
 DESCRIPTION:Netflix
 LOCATION:Soldier Field\, Chicago
 URL:https://www.netflix.com/tudum/articles/nfl-games-on-netflix
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261126T213838Z
-LAST-MODIFIED:20261126T213838Z
-SEQUENCE:19
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:20
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-netflix-2026-broncos-bills@sports-us-bein-calendar
 DTSTART:20261225T213000Z
 DTEND:20261226T013000Z
-SUMMARY:🏈 NFL : Denver Broncos [8W/3L] - Buffalo Bills [10W/1L]
+SUMMARY:🏈 NFL : Denver Broncos [9W/3L] - Buffalo Bills [10W/2L]
 DESCRIPTION:Netflix
 LOCATION:Empower Field at Mile High\, Denver
 URL:https://www.netflix.com/tudum/articles/nfl-games-on-netflix
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261128T075550Z
-LAST-MODIFIED:20261128T075550Z
-SEQUENCE:22
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-redzone-20261227@sports-us-bein-calendar
@@ -1566,44 +1566,44 @@ UID:nfl-20261228-dallas-cowboys-jacksonville-jaguars@sports-us-bein-calenda
  r
 DTSTART:20261228T012000Z
 DTEND:20261228T052000Z
-SUMMARY:🏈 NFL : Dallas Cowboys [5W/7L] - Jacksonville Jaguars [8W/3L]
+SUMMARY:🏈 NFL : Dallas Cowboys [5W/7L] - Jacksonville Jaguars [8W/4L]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:AT&T Stadium\, Arlington — Dallas Cowboys
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:19
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:20
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261229-detroit-lions-new-york-giants@sports-us-bein-calendar
 DTSTART:20261229T011500Z
 DTEND:20261229T051500Z
-SUMMARY:🏈 NFL : Detroit Lions [8W/3L] - New York Giants [7W/3L/1T]
+SUMMARY:🏈 NFL : Detroit Lions [9W/3L] - New York Giants [7W/4L/1T]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Ford Field\, Detroit
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:20
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:21
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20270101-baltimore-ravens-cincinnati-bengals@sports-us-bein-calenda
  r
 DTSTART:20270101T011500Z
 DTEND:20270101T051500Z
-SUMMARY:🏈 NFL : Cincinnati Bengals [8W/3L] - Baltimore Ravens [4W/8L]
+SUMMARY:🏈 NFL : Cincinnati Bengals [8W/4L] - Baltimore Ravens [4W/8L]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Paycor Stadium\, Cincinnati
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:18
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:19
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-redzone-20270103@sports-us-bein-calendar
@@ -1623,30 +1623,30 @@ UID:nfl-20270104-philadelphia-eagles-san-francisco-49ers@sports-us-bein-cal
  endar
 DTSTART:20270104T012000Z
 DTEND:20270104T052000Z
-SUMMARY:🏈 NFL : San Francisco 49ers [10W/1L] - Philadelphia Eagles [4W/7
+SUMMARY:🏈 NFL : San Francisco 49ers [11W/1L] - Philadelphia Eagles [4W/8
  L]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Levi's Stadium\, Santa Clara — San Francisco 49ers
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:22
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20270105-green-bay-packers-houston-texans@sports-us-bein-calendar
 DTSTART:20270105T011500Z
 DTEND:20270105T051500Z
-SUMMARY:🏈 NFL : Green Bay Packers [6W/5L] - Houston Texans [5W/6L]
+SUMMARY:🏈 NFL : Green Bay Packers [7W/5L] - Houston Texans [5W/7L]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Lambeau Field\, Green Bay
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261130T083228Z
-LAST-MODIFIED:20261130T083228Z
-SEQUENCE:18
+DTSTAMP:20261207T082317Z
+LAST-MODIFIED:20261207T082317Z
+SEQUENCE:19
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-redzone-20270110@sports-us-bein-calendar
