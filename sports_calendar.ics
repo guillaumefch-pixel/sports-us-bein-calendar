@@ -4460,15 +4460,15 @@ UID:nfl-20261228-dallas-cowboys-jacksonville-jaguars@sports-us-bein-calenda
  r
 DTSTART:20261228T012000Z
 DTEND:20261228T052000Z
-SUMMARY:🏈 NFL : Dallas Cowboys [5W/7L] - Jacksonville Jaguars [8W/4L]
+SUMMARY:🏈 NFL : Dallas Cowboys [5W/8L] - Jacksonville Jaguars [8W/4L]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:AT&T Stadium\, Arlington — Dallas Cowboys
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261207T082317Z
-LAST-MODIFIED:20261207T082317Z
-SEQUENCE:20
+DTSTAMP:20261208T183754Z
+LAST-MODIFIED:20261208T183754Z
+SEQUENCE:21
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261229-detroit-lions-new-york-giants@sports-us-bein-calendar
