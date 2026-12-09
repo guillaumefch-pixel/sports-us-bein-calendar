@@ -1106,32 +1106,32 @@ UID:ucl-slot-20261209T174500Z@sports-us-bein-calendar
 DTSTART:20261209T174500Z
 DTEND:20261209T194500Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• Real Betis [#6] - Côme [#3]\, Estadio La Cartuja\, Sevilla
-  — Real Betis\n• Slovan Bratislava [#36] - Shakhtar Donetsk [#26]\, N
+DESCRIPTION:• Real Betis [#6] - Côme [#4]\, Estadio La Cartuja\, Sevilla
+  — Real Betis\n• Slovan Bratislava [#36] - Shakhtar Donetsk [#28]\, N
  árodny Futbalovy Stadión\, Bratislava
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915283,401915282
-X-EU-RANKS:{"real betis": "#6"\, "como": "#3"\, "slovan bratislava": "#36"\
- , "shakhtar donetsk": "#26"}
-DTSTAMP:20261125T215845Z
-LAST-MODIFIED:20261125T215845Z
-SEQUENCE:11
+X-EU-RANKS:{"real betis": "#6"\, "como": "#4"\, "slovan bratislava": "#36"\
+ , "shakhtar donetsk": "#28"}
+DTSTAMP:20261209T115914Z
+LAST-MODIFIED:20261209T115914Z
+SEQUENCE:12
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20261209T200000Z@sports-us-bein-calendar
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• Arsenal [#7] - Real Madrid [#1]\, Emirates Stadium\, Londre
- s — Arsenal\n• Borussia Dortmund [#10] - Internazionale [#12]\, Signal
-  Iduna Park\, Aue — Borussia Dortmund\n• LASK Linz [#21] - Fenerbahce 
- [#16]\, Raiffeisen Arena (Linz)\, Linz\n• Lens [#34] - Bodo/Glimt [#20]\
- , Stade Bollaert-Delelis\, Lens\n• Liverpool [#5] - FC Porto [#22]\, Anf
- ield\, Liverpool\n• PSV Eindhoven [#30] - Atlético de Madrid [#18]\, Ph
- ilips Stadion\, Eindhoven\n• VfB Stuttgart [#17] - Lille [#29]\, MHPAren
+DESCRIPTION:• Arsenal [#7] - Real Madrid [#2]\, Emirates Stadium\, Londre
+ s — Arsenal\n• Borussia Dortmund [#11] - Internazionale [#13]\, Signal
+  Iduna Park\, Aue — Borussia Dortmund\n• LASK Linz [#26] - Fenerbahce 
+ [#18]\, Raiffeisen Arena (Linz)\, Linz\n• Lens [#35] - Bodo/Glimt [#24]\
+ , Stade Bollaert-Delelis\, Lens\n• Liverpool [#5] - FC Porto [#27]\, Anf
+ ield\, Liverpool\n• PSV Eindhoven [#31] - Atlético de Madrid [#20]\, Ph
+ ilips Stadion\, Eindhoven\n• VfB Stuttgart [#19] - Lille [#30]\, MHPAren
  a\, Stuttgart
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1139,14 +1139,14 @@ X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915367,401915368,401915281,401915370,401915369,401915366,40
  1915365
-X-EU-RANKS:{"arsenal": "#7"\, "real madrid": "#1"\, "borussia dortmund": "#
- 10"\, "internazionale": "#12"\, "lask linz": "#21"\, "fenerbahce": "#16"\,
-  "lens": "#34"\, "bodo glimt": "#20"\, "liverpool": "#5"\, "fc porto": "#2
- 2"\, "psv eindhoven": "#30"\, "atletico madrid": "#18"\, "vfb stuttgart": 
- "#17"\, "lille": "#29"}
-DTSTAMP:20261125T215845Z
-LAST-MODIFIED:20261125T215845Z
-SEQUENCE:11
+X-EU-RANKS:{"arsenal": "#7"\, "real madrid": "#2"\, "borussia dortmund": "#
+ 11"\, "internazionale": "#13"\, "lask linz": "#26"\, "fenerbahce": "#18"\,
+  "lens": "#35"\, "bodo glimt": "#24"\, "liverpool": "#5"\, "fc porto": "#2
+ 7"\, "psv eindhoven": "#31"\, "atletico madrid": "#20"\, "vfb stuttgart": 
+ "#19"\, "lille": "#30"}
+DTSTAMP:20261209T115914Z
+LAST-MODIFIED:20261209T115914Z
+SEQUENCE:12
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882770@sports-us-bein-calendar
@@ -1521,91 +1521,91 @@ UID:ucl-slot-20270119T174500Z@sports-us-bein-calendar
 DTSTART:20270119T174500Z
 DTEND:20270119T194500Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• Bodo/Glimt [#20] - Atlético de Madrid [#18]\, Aspmyra Stad
- ion\, Bodø/Glimt — Bodo/Glimt\n• Galatasaray [#14] - Feyenoord Rotter
- dam [#32]\, RAMS Park\, Istanbul — Galatasaray
+DESCRIPTION:• Bodo/Glimt [#24] - Atlético de Madrid [#20]\, Aspmyra Stad
+ ion\, Bodø/Glimt — Bodo/Glimt\n• Galatasaray [#12] - Feyenoord Rotter
+ dam [#33]\, RAMS Park\, Istanbul — Galatasaray
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915364,401915363
-X-EU-RANKS:{"bodo glimt": "#20"\, "atletico madrid": "#18"\, "galatasaray":
-  "#14"\, "feyenoord rotterdam": "#32"}
-DTSTAMP:20261125T215845Z
-LAST-MODIFIED:20261125T215845Z
-SEQUENCE:11
+X-EU-RANKS:{"bodo glimt": "#24"\, "atletico madrid": "#20"\, "galatasaray":
+  "#12"\, "feyenoord rotterdam": "#33"}
+DTSTAMP:20261209T115914Z
+LAST-MODIFIED:20261209T115914Z
+SEQUENCE:12
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270119T200000Z@sports-us-bein-calendar
 DTSTART:20270119T200000Z
 DTEND:20270119T220000Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• AEK Athens [#31] - AS Roma [#25]\, OPAP Arena\, Athens\n•
-  Aston Villa [#11] - Borussia Dortmund [#10]\, Villa Park\, Birmingham —
-  Aston Villa\n• FC Porto [#22] - Slavia Prague [#35]\, Estádio do Drag
- ão\, Porto\n• Internazionale [#12] - Liverpool [#5]\, San Siro\, Milan 
- — Internazionale\n• Lille [#29] - Slovan Bratislava [#36]\, Decathlon 
- Arena - Stade Pierre-Mauroy\, Lille\n• Real Madrid [#1] - LASK Linz [#21
- ]\, Santiago Bernabéu\, Madrid\n• VfB Stuttgart [#17] - Club Brugge [#1
- 3]\, MHPArena\, Stuttgart
+DESCRIPTION:• AEK Athens [#32] - AS Roma [#25]\, OPAP Arena\, Athens\n•
+  Aston Villa [#9] - Borussia Dortmund [#11]\, Villa Park\, Birmingham — 
+ Aston Villa\n• FC Porto [#27] - Slavia Prague [#29]\, Estádio do Dragã
+ o\, Porto\n• Internazionale [#13] - Liverpool [#5]\, San Siro\, Milan 
+ — Internazionale\n• Lille [#30] - Slovan Bratislava [#36]\, Decathlon 
+ Arena - Stade Pierre-Mauroy\, Lille\n• Real Madrid [#2] - LASK Linz [#26
+ ]\, Santiago Bernabéu\, Madrid\n• VfB Stuttgart [#19] - Club Brugge [#1
+ 4]\, MHPArena\, Stuttgart
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915362,401915279,401915278,401915360,401915361,401915280,40
  1915359
-X-EU-RANKS:{"aek athens": "#31"\, "as roma": "#25"\, "aston villa": "#11"\,
-  "borussia dortmund": "#10"\, "fc porto": "#22"\, "slavia prague": "#35"\,
-  "internazionale": "#12"\, "liverpool": "#5"\, "lille": "#29"\, "slovan br
- atislava": "#36"\, "real madrid": "#1"\, "lask linz": "#21"\, "vfb stuttga
- rt": "#17"\, "club brugge": "#13"}
-DTSTAMP:20261125T215845Z
-LAST-MODIFIED:20261125T215845Z
-SEQUENCE:11
+X-EU-RANKS:{"aek athens": "#32"\, "as roma": "#25"\, "aston villa": "#9"\, 
+ "borussia dortmund": "#11"\, "fc porto": "#27"\, "slavia prague": "#29"\, 
+ "internazionale": "#13"\, "liverpool": "#5"\, "lille": "#30"\, "slovan bra
+ tislava": "#36"\, "real madrid": "#2"\, "lask linz": "#26"\, "vfb stuttgar
+ t": "#19"\, "club brugge": "#14"}
+DTSTAMP:20261209T115914Z
+LAST-MODIFIED:20261209T115914Z
+SEQUENCE:12
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270120T174500Z@sports-us-bein-calendar
 DTSTART:20270120T174500Z
 DTEND:20270120T194500Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• Fenerbahce [#16] - Villarreal [#24]\, Şükrü Saracoğlu S
- tadium\, Istanbul — Fenerbahce\n• Sabah FK [#33] - Napoli [#28]\, Baku
+DESCRIPTION:• Fenerbahce [#18] - Villarreal [#15]\, Şükrü Saracoğlu S
+ tadium\, Istanbul — Fenerbahce\n• Sabah FK [#34] - Napoli [#22]\, Baku
   Olympic Stadium\, Baku — Sabah FK
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915277,401915358
-X-EU-RANKS:{"fenerbahce": "#16"\, "villarreal": "#24"\, "sabah fk": "#33"\,
-  "napoli": "#28"}
-DTSTAMP:20261125T215845Z
-LAST-MODIFIED:20261125T215845Z
-SEQUENCE:11
+X-EU-RANKS:{"fenerbahce": "#18"\, "villarreal": "#15"\, "sabah fk": "#34"\,
+  "napoli": "#22"}
+DTSTAMP:20261209T115914Z
+LAST-MODIFIED:20261209T115914Z
+SEQUENCE:12
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270120T200000Z@sports-us-bein-calendar
 DTSTART:20270120T200000Z
 DTEND:20270120T220000Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• Lens [#34] - Manchester City [#8]\, Stade Bollaert-Delelis\
- , Lens\n• Manchester United [#19] - Bayern Munich [#15]\, Old Trafford\,
-  Manchester\n• RB Leipzig [#23] - Shakhtar Donetsk [#26]\, Red Bull Aren
- a\, Leipzig\n• Real Betis [#6] - Arsenal [#7]\, Estadio La Cartuja\, Sev
- illa — Real Betis\n• Sporting CP [#9] - FC Barcelone [#4]\, Estádio J
- osé Alvalade\, Lisbon — Sporting CP\n• Viking FK [#27] - PSV Eindhove
- n [#30]\, Viking Stadion\, Stavanger — Viking FK
+DESCRIPTION:• Lens [#35] - Manchester City [#10]\, Stade Bollaert-Delelis
+ \, Lens\n• Manchester United [#17] - Bayern Munich [#16]\, Old Trafford\
+ , Manchester\n• RB Leipzig [#23] - Shakhtar Donetsk [#28]\, Red Bull Are
+ na\, Leipzig\n• Real Betis [#6] - Arsenal [#7]\, Estadio La Cartuja\, Se
+ villa — Real Betis\n• Sporting CP [#8] - FC Barcelone [#1]\, Estádio 
+ José Alvalade\, Lisbon — Sporting CP\n• Viking FK [#21] - PSV Eindhov
+ en [#31]\, Viking Stadion\, Stavanger — Viking FK
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915274,401915357,401915276,401915275,401915356,401915272
-X-EU-RANKS:{"lens": "#34"\, "manchester city": "#8"\, "manchester united": 
- "#19"\, "bayern munich": "#15"\, "rb leipzig": "#23"\, "shakhtar donetsk":
-  "#26"\, "real betis": "#6"\, "arsenal": "#7"\, "sporting cp": "#9"\, "bar
- celona": "#4"\, "viking fk": "#27"\, "psv eindhoven": "#30"}
-DTSTAMP:20261125T215845Z
-LAST-MODIFIED:20261125T215845Z
-SEQUENCE:13
+X-EU-RANKS:{"lens": "#35"\, "manchester city": "#10"\, "manchester united":
+  "#17"\, "bayern munich": "#16"\, "rb leipzig": "#23"\, "shakhtar donetsk"
+ : "#28"\, "real betis": "#6"\, "arsenal": "#7"\, "sporting cp": "#8"\, "ba
+ rcelona": "#1"\, "viking fk": "#21"\, "psv eindhoven": "#31"}
+DTSTAMP:20261209T115914Z
+LAST-MODIFIED:20261209T115914Z
+SEQUENCE:14
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884664@sports-us-bein-calendar
@@ -1687,24 +1687,24 @@ UID:ucl-slot-20270127T200000Z@sports-us-bein-calendar
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• AS Roma [#25] - Lille [#29]\, Olimpico\, Rome\n• Arsenal 
- [#7] - Sabah FK [#33]\, Emirates Stadium\, Londres — Arsenal\n• Atlét
- ico de Madrid [#18] - Fenerbahce [#16]\, Riyadh Air Metropolitano\, Madrid
- \n• Bayern Munich [#15] - Real Betis [#6]\, Allianz Arena\, Munich\n• 
- Borussia Dortmund [#10] - AEK Athens [#31]\, Signal Iduna Park\, Aue — B
- orussia Dortmund\n• Club Brugge [#13] - Bodo/Glimt [#20]\, Jan Breydel S
- tadium\, Brugge\n• FC Barcelone [#4] - Côme [#3]\, Spotify Camp Nou\, B
- arcelone\n• Feyenoord Rotterdam [#32] - RB Leipzig [#23]\, De Kuip\, Rot
- terdam\n• LASK Linz [#21] - FC Porto [#22]\, Raiffeisen Arena (Linz)\, L
- inz\n• Liverpool [#5] - Lens [#34]\, Anfield\, Liverpool\n• Manchester
-  City [#8] - Sporting CP [#9]\, Etihad Stadium\, Manchester\n• Napoli [#
- 28] - Viking FK [#27]\, Stadio Diego Armando Maradona\, Napoli\n• PSV Ei
- ndhoven [#30] - VfB Stuttgart [#17]\, Philips Stadion\, Eindhoven\n• Sha
- khtar Donetsk [#26] - Real Madrid [#1]\, Stamford Bridge\, Londres — Sha
- khtar Donetsk\n• Slavia Prague [#35] - Aston Villa [#11]\, Fortuna Arena
- \, Prague\n• Slovan Bratislava [#36] - Internazionale [#12]\, Národny F
- utbalovy Stadión\, Bratislava\n• Villarreal [#24] - Manchester United [
- #19]\, Estadio de la Cerámica\, Villarreal
+DESCRIPTION:• AS Roma [#25] - Lille [#30]\, Olimpico\, Rome\n• Arsenal 
+ [#7] - Sabah FK [#34]\, Emirates Stadium\, Londres — Arsenal\n• Atlét
+ ico de Madrid [#20] - Fenerbahce [#18]\, Riyadh Air Metropolitano\, Madrid
+ \n• Bayern Munich [#16] - Real Betis [#6]\, Allianz Arena\, Munich\n• 
+ Borussia Dortmund [#11] - AEK Athens [#32]\, Signal Iduna Park\, Aue — B
+ orussia Dortmund\n• Club Brugge [#14] - Bodo/Glimt [#24]\, Jan Breydel S
+ tadium\, Brugge\n• FC Barcelone [#1] - Côme [#4]\, Spotify Camp Nou\, B
+ arcelone\n• Feyenoord Rotterdam [#33] - RB Leipzig [#23]\, De Kuip\, Rot
+ terdam\n• LASK Linz [#26] - FC Porto [#27]\, Raiffeisen Arena (Linz)\, L
+ inz\n• Liverpool [#5] - Lens [#35]\, Anfield\, Liverpool\n• Manchester
+  City [#10] - Sporting CP [#8]\, Etihad Stadium\, Manchester\n• Napoli [
+ #22] - Viking FK [#21]\, Stadio Diego Armando Maradona\, Napoli\n• PSV E
+ indhoven [#31] - VfB Stuttgart [#19]\, Philips Stadion\, Eindhoven\n• Sh
+ akhtar Donetsk [#28] - Real Madrid [#2]\, Stamford Bridge\, Londres — Sh
+ akhtar Donetsk\n• Slavia Prague [#29] - Aston Villa [#9]\, Fortuna Arena
+ \, Prague\n• Slovan Bratislava [#36] - Internazionale [#13]\, Národny F
+ utbalovy Stadión\, Bratislava\n• Villarreal [#15] - Manchester United [
+ #17]\, Estadio de la Cerámica\, Villarreal
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
@@ -1712,20 +1712,20 @@ X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915354,401915346,401915347,401915348,401915265,401915266,40
  1915264,401915271,401915355,401915353,401915352,401915268,401915350,401915
  270,401915351,401915269,401915349
-X-EU-RANKS:{"as roma": "#25"\, "lille": "#29"\, "arsenal": "#7"\, "sabah fk
- ": "#33"\, "atletico madrid": "#18"\, "fenerbahce": "#16"\, "bayern munich
- ": "#15"\, "real betis": "#6"\, "borussia dortmund": "#10"\, "aek athens":
-  "#31"\, "club brugge": "#13"\, "bodo glimt": "#20"\, "barcelona": "#4"\, 
- "como": "#3"\, "feyenoord rotterdam": "#32"\, "rb leipzig": "#23"\, "lask 
- linz": "#21"\, "fc porto": "#22"\, "liverpool": "#5"\, "lens": "#34"\, "ma
- nchester city": "#8"\, "sporting cp": "#9"\, "napoli": "#28"\, "viking fk"
- : "#27"\, "psv eindhoven": "#30"\, "vfb stuttgart": "#17"\, "shakhtar done
- tsk": "#26"\, "real madrid": "#1"\, "slavia prague": "#35"\, "aston villa"
- : "#11"\, "slovan bratislava": "#36"\, "internazionale": "#12"\, "villarre
- al": "#24"\, "manchester united": "#19"}
-DTSTAMP:20261125T215845Z
-LAST-MODIFIED:20261125T215845Z
-SEQUENCE:13
+X-EU-RANKS:{"as roma": "#25"\, "lille": "#30"\, "arsenal": "#7"\, "sabah fk
+ ": "#34"\, "atletico madrid": "#20"\, "fenerbahce": "#18"\, "bayern munich
+ ": "#16"\, "real betis": "#6"\, "borussia dortmund": "#11"\, "aek athens":
+  "#32"\, "club brugge": "#14"\, "bodo glimt": "#24"\, "barcelona": "#1"\, 
+ "como": "#4"\, "feyenoord rotterdam": "#33"\, "rb leipzig": "#23"\, "lask 
+ linz": "#26"\, "fc porto": "#27"\, "liverpool": "#5"\, "lens": "#35"\, "ma
+ nchester city": "#10"\, "sporting cp": "#8"\, "napoli": "#22"\, "viking fk
+ ": "#21"\, "psv eindhoven": "#31"\, "vfb stuttgart": "#19"\, "shakhtar don
+ etsk": "#28"\, "real madrid": "#2"\, "slavia prague": "#29"\, "aston villa
+ ": "#9"\, "slovan bratislava": "#36"\, "internazionale": "#13"\, "villarre
+ al": "#15"\, "manchester united": "#17"}
+DTSTAMP:20261209T115914Z
+LAST-MODIFIED:20261209T115914Z
+SEQUENCE:14
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884655@sports-us-bein-calendar
