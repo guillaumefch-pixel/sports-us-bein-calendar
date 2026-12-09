@@ -1045,7 +1045,7 @@ UID:pl-espn-401879199@sports-us-bein-calendar
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
 SUMMARY:⚽ Premier League : Manchester City [#2] - Hull City [#9]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ LIVE 6
 LOCATION:Etihad Stadium\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879199
 STATUS:CONFIRMED
@@ -1054,16 +1054,16 @@ X-PL-HOME:Manchester City
 X-PL-AWAY:Hull City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261205T204949Z
-LAST-MODIFIED:20261205T204949Z
-SEQUENCE:25
+DTSTAMP:20261209T115438Z
+LAST-MODIFIED:20261209T115438Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879200@sports-us-bein-calendar
 DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
 SUMMARY:🔥 ⚽ Premier League : Liverpool [#3] - Tottenham Hotspur [#10]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Anfield\, Liverpool
 URL:https://www.espn.com/soccer/match/_/gameId/401879200
 STATUS:CONFIRMED
@@ -1072,9 +1072,9 @@ X-PL-HOME:Liverpool
 X-PL-AWAY:Tottenham Hotspur
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261205T204949Z
-LAST-MODIFIED:20261205T204949Z
-SEQUENCE:28
+DTSTAMP:20261209T115438Z
+LAST-MODIFIED:20261209T115438Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879204@sports-us-bein-calendar
