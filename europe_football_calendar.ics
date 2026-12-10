@@ -1242,19 +1242,19 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882762@sports-us-bein-calendar
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
-SUMMARY:⚽ La Liga : FC Barcelone [#1] - Real Sociedad [#6]
+SUMMARY:⚽ La Liga : FC Barcelone [#1] - Real Sociedad [#7]
 DESCRIPTION:Disney+
 LOCATION:Spotify Camp Nou\, Barcelone
 URL:https://www.espn.com/soccer/match/_/gameId/401882762
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"barcelona": "#1"\, "real sociedad": "#6"}
+X-EU-RANKS:{"barcelona": "#1"\, "real sociedad": "#7"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261201T031157Z
-LAST-MODIFIED:20261201T031157Z
-SEQUENCE:12
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882764@sports-us-bein-calendar
@@ -1501,7 +1501,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882736@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Real Sociedad [#6] — hor
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Real Sociedad [#7] — hor
  aire à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -1509,103 +1509,103 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882736
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "real sociedad": "#6"}
+X-EU-RANKS:{"atletico madrid": "#3"\, "real sociedad": "#7"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261203T081616Z
-LAST-MODIFIED:20261203T081616Z
-SEQUENCE:16
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:17
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270119T174500Z@sports-us-bein-calendar
 DTSTART:20270119T174500Z
 DTEND:20270119T194500Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• Bodo/Glimt [#24] - Atlético de Madrid [#20]\, Aspmyra Stad
+DESCRIPTION:• Bodo/Glimt [#28] - Atlético de Madrid [#19]\, Aspmyra Stad
  ion\, Bodø/Glimt — Bodo/Glimt\n• Galatasaray [#12] - Feyenoord Rotter
- dam [#33]\, RAMS Park\, Istanbul — Galatasaray
+ dam [#34]\, RAMS Park\, Istanbul — Galatasaray
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915364,401915363
-X-EU-RANKS:{"bodo glimt": "#24"\, "atletico madrid": "#20"\, "galatasaray":
-  "#12"\, "feyenoord rotterdam": "#33"}
-DTSTAMP:20261209T115914Z
-LAST-MODIFIED:20261209T115914Z
-SEQUENCE:12
+X-EU-RANKS:{"bodo glimt": "#28"\, "atletico madrid": "#19"\, "galatasaray":
+  "#12"\, "feyenoord rotterdam": "#34"}
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270119T200000Z@sports-us-bein-calendar
 DTSTART:20270119T200000Z
 DTEND:20270119T220000Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• AEK Athens [#32] - AS Roma [#25]\, OPAP Arena\, Athens\n•
-  Aston Villa [#9] - Borussia Dortmund [#11]\, Villa Park\, Birmingham — 
- Aston Villa\n• FC Porto [#27] - Slavia Prague [#29]\, Estádio do Dragã
- o\, Porto\n• Internazionale [#13] - Liverpool [#5]\, San Siro\, Milan 
- — Internazionale\n• Lille [#30] - Slovan Bratislava [#36]\, Decathlon 
- Arena - Stade Pierre-Mauroy\, Lille\n• Real Madrid [#2] - LASK Linz [#26
- ]\, Santiago Bernabéu\, Madrid\n• VfB Stuttgart [#19] - Club Brugge [#1
- 4]\, MHPArena\, Stuttgart
+DESCRIPTION:• AEK Athens [#33] - AS Roma [#29]\, OPAP Arena\, Athens\n•
+  Aston Villa [#10] - Borussia Dortmund [#6]\, Villa Park\, Birmingham — 
+ Aston Villa\n• FC Porto [#14] - Slavia Prague [#32]\, Estádio do Dragã
+ o\, Porto\n• Internazionale [#13] - Liverpool [#7]\, San Siro\, Milan 
+ — Internazionale\n• Lille [#27] - Slovan Bratislava [#36]\, Decathlon 
+ Arena - Stade Pierre-Mauroy\, Lille\n• Real Madrid [#1] - LASK Linz [#22
+ ]\, Santiago Bernabéu\, Madrid\n• VfB Stuttgart [#23] - Club Brugge [#1
+ 5]\, MHPArena\, Stuttgart
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915362,401915279,401915278,401915360,401915361,401915280,40
  1915359
-X-EU-RANKS:{"aek athens": "#32"\, "as roma": "#25"\, "aston villa": "#9"\, 
- "borussia dortmund": "#11"\, "fc porto": "#27"\, "slavia prague": "#29"\, 
- "internazionale": "#13"\, "liverpool": "#5"\, "lille": "#30"\, "slovan bra
- tislava": "#36"\, "real madrid": "#2"\, "lask linz": "#26"\, "vfb stuttgar
- t": "#19"\, "club brugge": "#14"}
-DTSTAMP:20261209T115914Z
-LAST-MODIFIED:20261209T115914Z
-SEQUENCE:12
+X-EU-RANKS:{"aek athens": "#33"\, "as roma": "#29"\, "aston villa": "#10"\,
+  "borussia dortmund": "#6"\, "fc porto": "#14"\, "slavia prague": "#32"\, 
+ "internazionale": "#13"\, "liverpool": "#7"\, "lille": "#27"\, "slovan bra
+ tislava": "#36"\, "real madrid": "#1"\, "lask linz": "#22"\, "vfb stuttgar
+ t": "#23"\, "club brugge": "#15"}
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270120T174500Z@sports-us-bein-calendar
 DTSTART:20270120T174500Z
 DTEND:20270120T194500Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• Fenerbahce [#18] - Villarreal [#15]\, Şükrü Saracoğlu S
- tadium\, Istanbul — Fenerbahce\n• Sabah FK [#34] - Napoli [#22]\, Baku
+DESCRIPTION:• Fenerbahce [#17] - Villarreal [#16]\, Şükrü Saracoğlu S
+ tadium\, Istanbul — Fenerbahce\n• Sabah FK [#35] - Napoli [#25]\, Baku
   Olympic Stadium\, Baku — Sabah FK
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915277,401915358
-X-EU-RANKS:{"fenerbahce": "#18"\, "villarreal": "#15"\, "sabah fk": "#34"\,
-  "napoli": "#22"}
-DTSTAMP:20261209T115914Z
-LAST-MODIFIED:20261209T115914Z
-SEQUENCE:12
+X-EU-RANKS:{"fenerbahce": "#17"\, "villarreal": "#16"\, "sabah fk": "#35"\,
+  "napoli": "#25"}
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270120T200000Z@sports-us-bein-calendar
 DTSTART:20270120T200000Z
 DTEND:20270120T220000Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• Lens [#35] - Manchester City [#10]\, Stade Bollaert-Delelis
- \, Lens\n• Manchester United [#17] - Bayern Munich [#16]\, Old Trafford\
- , Manchester\n• RB Leipzig [#23] - Shakhtar Donetsk [#28]\, Red Bull Are
- na\, Leipzig\n• Real Betis [#6] - Arsenal [#7]\, Estadio La Cartuja\, Se
- villa — Real Betis\n• Sporting CP [#8] - FC Barcelone [#1]\, Estádio 
- José Alvalade\, Lisbon — Sporting CP\n• Viking FK [#21] - PSV Eindhov
+DESCRIPTION:• Lens [#30] - Manchester City [#11]\, Stade Bollaert-Delelis
+ \, Lens\n• Manchester United [#20] - Bayern Munich [#18]\, Old Trafford\
+ , Manchester\n• RB Leipzig [#26] - Shakhtar Donetsk [#21]\, Red Bull Are
+ na\, Leipzig\n• Real Betis [#5] - Arsenal [#9]\, Estadio La Cartuja\, Se
+ villa — Real Betis\n• Sporting CP [#8] - FC Barcelone [#2]\, Estádio 
+ José Alvalade\, Lisbon — Sporting CP\n• Viking FK [#24] - PSV Eindhov
  en [#31]\, Viking Stadion\, Stavanger — Viking FK
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
 X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915274,401915357,401915276,401915275,401915356,401915272
-X-EU-RANKS:{"lens": "#35"\, "manchester city": "#10"\, "manchester united":
-  "#17"\, "bayern munich": "#16"\, "rb leipzig": "#23"\, "shakhtar donetsk"
- : "#28"\, "real betis": "#6"\, "arsenal": "#7"\, "sporting cp": "#8"\, "ba
- rcelona": "#1"\, "viking fk": "#21"\, "psv eindhoven": "#31"}
-DTSTAMP:20261209T115914Z
-LAST-MODIFIED:20261209T115914Z
-SEQUENCE:14
+X-EU-RANKS:{"lens": "#30"\, "manchester city": "#11"\, "manchester united":
+  "#20"\, "bayern munich": "#18"\, "rb leipzig": "#26"\, "shakhtar donetsk"
+ : "#21"\, "real betis": "#5"\, "arsenal": "#9"\, "sporting cp": "#8"\, "ba
+ rcelona": "#2"\, "viking fk": "#24"\, "psv eindhoven": "#31"}
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:15
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884664@sports-us-bein-calendar
@@ -1687,24 +1687,24 @@ UID:ucl-slot-20270127T200000Z@sports-us-bein-calendar
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
 SUMMARY:Ligue des champions
-DESCRIPTION:• AS Roma [#25] - Lille [#30]\, Olimpico\, Rome\n• Arsenal 
- [#7] - Sabah FK [#34]\, Emirates Stadium\, Londres — Arsenal\n• Atlét
- ico de Madrid [#20] - Fenerbahce [#18]\, Riyadh Air Metropolitano\, Madrid
- \n• Bayern Munich [#16] - Real Betis [#6]\, Allianz Arena\, Munich\n• 
- Borussia Dortmund [#11] - AEK Athens [#32]\, Signal Iduna Park\, Aue — B
- orussia Dortmund\n• Club Brugge [#14] - Bodo/Glimt [#24]\, Jan Breydel S
- tadium\, Brugge\n• FC Barcelone [#1] - Côme [#4]\, Spotify Camp Nou\, B
- arcelone\n• Feyenoord Rotterdam [#33] - RB Leipzig [#23]\, De Kuip\, Rot
- terdam\n• LASK Linz [#26] - FC Porto [#27]\, Raiffeisen Arena (Linz)\, L
- inz\n• Liverpool [#5] - Lens [#35]\, Anfield\, Liverpool\n• Manchester
-  City [#10] - Sporting CP [#8]\, Etihad Stadium\, Manchester\n• Napoli [
- #22] - Viking FK [#21]\, Stadio Diego Armando Maradona\, Napoli\n• PSV E
- indhoven [#31] - VfB Stuttgart [#19]\, Philips Stadion\, Eindhoven\n• Sh
- akhtar Donetsk [#28] - Real Madrid [#2]\, Stamford Bridge\, Londres — Sh
- akhtar Donetsk\n• Slavia Prague [#29] - Aston Villa [#9]\, Fortuna Arena
+DESCRIPTION:• AS Roma [#29] - Lille [#27]\, Olimpico\, Rome\n• Arsenal 
+ [#9] - Sabah FK [#35]\, Emirates Stadium\, Londres — Arsenal\n• Atlét
+ ico de Madrid [#19] - Fenerbahce [#17]\, Riyadh Air Metropolitano\, Madrid
+ \n• Bayern Munich [#18] - Real Betis [#5]\, Allianz Arena\, Munich\n• 
+ Borussia Dortmund [#6] - AEK Athens [#33]\, Signal Iduna Park\, Aue — Bo
+ russia Dortmund\n• Club Brugge [#15] - Bodo/Glimt [#28]\, Jan Breydel St
+ adium\, Brugge\n• FC Barcelone [#2] - Côme [#4]\, Spotify Camp Nou\, Ba
+ rcelone\n• Feyenoord Rotterdam [#34] - RB Leipzig [#26]\, De Kuip\, Rott
+ erdam\n• LASK Linz [#22] - FC Porto [#14]\, Raiffeisen Arena (Linz)\, Li
+ nz\n• Liverpool [#7] - Lens [#30]\, Anfield\, Liverpool\n• Manchester 
+ City [#11] - Sporting CP [#8]\, Etihad Stadium\, Manchester\n• Napoli [#
+ 25] - Viking FK [#24]\, Stadio Diego Armando Maradona\, Napoli\n• PSV Ei
+ ndhoven [#31] - VfB Stuttgart [#23]\, Philips Stadion\, Eindhoven\n• Sha
+ khtar Donetsk [#21] - Real Madrid [#1]\, Stamford Bridge\, Londres — Sha
+ khtar Donetsk\n• Slavia Prague [#32] - Aston Villa [#10]\, Fortuna Arena
  \, Prague\n• Slovan Bratislava [#36] - Internazionale [#13]\, Národny F
- utbalovy Stadión\, Bratislava\n• Villarreal [#15] - Manchester United [
- #17]\, Estadio de la Cerámica\, Villarreal
+ utbalovy Stadión\, Bratislava\n• Villarreal [#16] - Manchester United [
+ #20]\, Estadio de la Cerámica\, Villarreal
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:uefa.champions
@@ -1712,20 +1712,20 @@ X-EU-GROUPED:TRUE
 X-EU-MATCHES:401915354,401915346,401915347,401915348,401915265,401915266,40
  1915264,401915271,401915355,401915353,401915352,401915268,401915350,401915
  270,401915351,401915269,401915349
-X-EU-RANKS:{"as roma": "#25"\, "lille": "#30"\, "arsenal": "#7"\, "sabah fk
- ": "#34"\, "atletico madrid": "#20"\, "fenerbahce": "#18"\, "bayern munich
- ": "#16"\, "real betis": "#6"\, "borussia dortmund": "#11"\, "aek athens":
-  "#32"\, "club brugge": "#14"\, "bodo glimt": "#24"\, "barcelona": "#1"\, 
- "como": "#4"\, "feyenoord rotterdam": "#33"\, "rb leipzig": "#23"\, "lask 
- linz": "#26"\, "fc porto": "#27"\, "liverpool": "#5"\, "lens": "#35"\, "ma
- nchester city": "#10"\, "sporting cp": "#8"\, "napoli": "#22"\, "viking fk
- ": "#21"\, "psv eindhoven": "#31"\, "vfb stuttgart": "#19"\, "shakhtar don
- etsk": "#28"\, "real madrid": "#2"\, "slavia prague": "#29"\, "aston villa
- ": "#9"\, "slovan bratislava": "#36"\, "internazionale": "#13"\, "villarre
- al": "#15"\, "manchester united": "#17"}
-DTSTAMP:20261209T115914Z
-LAST-MODIFIED:20261209T115914Z
-SEQUENCE:14
+X-EU-RANKS:{"as roma": "#29"\, "lille": "#27"\, "arsenal": "#9"\, "sabah fk
+ ": "#35"\, "atletico madrid": "#19"\, "fenerbahce": "#17"\, "bayern munich
+ ": "#18"\, "real betis": "#5"\, "borussia dortmund": "#6"\, "aek athens": 
+ "#33"\, "club brugge": "#15"\, "bodo glimt": "#28"\, "barcelona": "#2"\, "
+ como": "#4"\, "feyenoord rotterdam": "#34"\, "rb leipzig": "#26"\, "lask l
+ inz": "#22"\, "fc porto": "#14"\, "liverpool": "#7"\, "lens": "#30"\, "man
+ chester city": "#11"\, "sporting cp": "#8"\, "napoli": "#25"\, "viking fk"
+ : "#24"\, "psv eindhoven": "#31"\, "vfb stuttgart": "#23"\, "shakhtar done
+ tsk": "#21"\, "real madrid": "#1"\, "slavia prague": "#32"\, "aston villa"
+ : "#10"\, "slovan bratislava": "#36"\, "internazionale": "#13"\, "villarre
+ al": "#16"\, "manchester united": "#20"}
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:15
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884655@sports-us-bein-calendar
@@ -1845,7 +1845,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882687@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:⚽ La Liga : Villarreal [#7] - FC Barcelone [#1] — horaire à co
+SUMMARY:⚽ La Liga : Villarreal [#8] - FC Barcelone [#1] — horaire à co
  nfirmer
 DESCRIPTION:Disney+
 LOCATION:Estadio de la Cerámica\, Villarreal
@@ -1853,18 +1853,18 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882687
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"villarreal": "#7"\, "barcelona": "#1"}
+X-EU-RANKS:{"villarreal": "#8"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261205T205457Z
-LAST-MODIFIED:20261205T205457Z
-SEQUENCE:24
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:25
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882691@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:⚽ La Liga : Real Madrid [#2] - Athletic Club [#8] — horaire à 
+SUMMARY:⚽ La Liga : Real Madrid [#2] - Athletic Club [#6] — horaire à 
  confirmer
 DESCRIPTION:Disney+
 LOCATION:Santiago Bernabéu\, Madrid
@@ -1872,12 +1872,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882691
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"real madrid": "#2"\, "athletic club": "#8"}
+X-EU-RANKS:{"real madrid": "#2"\, "athletic club": "#6"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:23
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882693@sports-us-bein-calendar
@@ -2035,7 +2035,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882676@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:⚽ La Liga : Athletic Club [#8] - FC Barcelone [#1] — horaire à
+SUMMARY:⚽ La Liga : Athletic Club [#6] - FC Barcelone [#1] — horaire à
   confirmer
 DESCRIPTION:Disney+
 LOCATION:San Mamés\, Bilbao — Athletic Club
@@ -2043,12 +2043,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882676
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"athletic club": "#8"\, "barcelona": "#1"}
+X-EU-RANKS:{"athletic club": "#6"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:21
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884610@sports-us-bein-calendar
@@ -2092,7 +2092,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882657@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:⚽ La Liga : Villarreal [#7] - Real Madrid [#2] — horaire à con
+SUMMARY:⚽ La Liga : Villarreal [#8] - Real Madrid [#2] — horaire à con
  firmer
 DESCRIPTION:Disney+
 LOCATION:Estadio de la Cerámica\, Villarreal
@@ -2100,12 +2100,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882657
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"villarreal": "#7"\, "real madrid": "#2"}
+X-EU-RANKS:{"villarreal": "#8"\, "real madrid": "#2"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261205T205457Z
-LAST-MODIFIED:20261205T205457Z
-SEQUENCE:26
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882661@sports-us-bein-calendar
@@ -2510,7 +2510,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882597@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:⚽ La Liga : Villarreal [#7] - Atlético de Madrid [#3] — horair
+SUMMARY:⚽ La Liga : Villarreal [#8] - Atlético de Madrid [#3] — horair
  e à confirmer
 DESCRIPTION:Disney+
 LOCATION:Estadio de la Cerámica\, Villarreal
@@ -2518,12 +2518,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882597
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"villarreal": "#7"\, "atletico madrid": "#3"}
+X-EU-RANKS:{"villarreal": "#8"\, "atletico madrid": "#3"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261205T205457Z
-LAST-MODIFIED:20261205T205457Z
-SEQUENCE:28
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882600@sports-us-bein-calendar
@@ -2719,7 +2719,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882568@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-SUMMARY:⚽ La Liga : Real Sociedad [#6] - FC Barcelone [#1] — horaire à
+SUMMARY:⚽ La Liga : Real Sociedad [#7] - FC Barcelone [#1] — horaire à
   confirmer
 DESCRIPTION:Disney+
 LOCATION:Reale Arena\, San Sebastian — Real Sociedad
@@ -2727,12 +2727,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882568
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"real sociedad": "#6"\, "barcelona": "#1"}
+X-EU-RANKS:{"real sociedad": "#7"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261130T085951Z
-LAST-MODIFIED:20261130T085951Z
-SEQUENCE:11
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:12
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882569@sports-us-bein-calendar
@@ -2813,7 +2813,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882565@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Athletic Club [#8] — hor
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Athletic Club [#6] — hor
  aire à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -2821,12 +2821,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882565
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "athletic club": "#8"}
+X-EU-RANKS:{"atletico madrid": "#3"\, "athletic club": "#6"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:27
+DTSTAMP:20261210T034049Z
+LAST-MODIFIED:20261210T034049Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882566@sports-us-bein-calendar
