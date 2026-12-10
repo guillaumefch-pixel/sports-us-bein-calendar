@@ -1082,7 +1082,7 @@ DTSTART:20261220T163000Z
 DTEND:20261220T183000Z
 SUMMARY:🔥🔥 ⚽ Premier League : Arsenal [#1] - Manchester United [#19
  ]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+
 LOCATION:Emirates Stadium\, Londres — Arsenal
 URL:https://www.espn.com/soccer/match/_/gameId/401879204
 STATUS:CONFIRMED
@@ -1091,9 +1091,9 @@ X-PL-HOME:Arsenal
 X-PL-AWAY:Manchester United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261206T205137Z
-LAST-MODIFIED:20261206T205137Z
-SEQUENCE:18
+DTSTAMP:20261210T033136Z
+LAST-MODIFIED:20261210T033136Z
+SEQUENCE:19
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879202@sports-us-bein-calendar
