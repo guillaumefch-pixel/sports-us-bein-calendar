@@ -1100,7 +1100,7 @@ UID:pl-espn-401879202@sports-us-bein-calendar
 DTSTART:20261221T200000Z
 DTEND:20261221T220000Z
 SUMMARY:⚽ Premier League : Chelsea [#7] - Aston Villa [#11]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879202
 STATUS:CONFIRMED
@@ -1109,9 +1109,9 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Aston Villa
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261206T205137Z
-LAST-MODIFIED:20261206T205137Z
-SEQUENCE:29
+DTSTAMP:20261211T154009Z
+LAST-MODIFIED:20261211T154009Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878731@sports-us-bein-calendar
