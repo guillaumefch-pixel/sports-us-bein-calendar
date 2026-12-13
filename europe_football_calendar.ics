@@ -1224,37 +1224,37 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884700@sports-us-bein-calendar
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
-SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Werder Bremen [#6]
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Werder Bremen [#7]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
 URL:https://www.espn.com/soccer/match/_/gameId/401884700
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#2"\, "werder bremen": "#6"}
+X-EU-RANKS:{"bayern munich": "#2"\, "werder bremen": "#7"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:21
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882762@sports-us-bein-calendar
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
-SUMMARY:⚽ La Liga : FC Barcelone [#1] - Real Sociedad [#7]
+SUMMARY:⚽ La Liga : FC Barcelone [#1] - Real Sociedad [#8]
 DESCRIPTION:Disney+
 LOCATION:Spotify Camp Nou\, Barcelone
 URL:https://www.espn.com/soccer/match/_/gameId/401882762
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"barcelona": "#1"\, "real sociedad": "#7"}
+X-EU-RANKS:{"barcelona": "#1"\, "real sociedad": "#8"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:13
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:14
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882764@sports-us-bein-calendar
@@ -1332,19 +1332,19 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882749@sports-us-bein-calendar
 DTSTART:20270103T151500Z
 DTEND:20270103T171500Z
-SUMMARY:⚽ La Liga : Real Madrid [#2] - Getafe [#17]
+SUMMARY:⚽ La Liga : Real Madrid [#2] - Getafe [#18]
 DESCRIPTION:Disney+
 LOCATION:Santiago Bernabéu\, Madrid
 URL:https://www.espn.com/soccer/match/_/gameId/401882749
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"real madrid": "#2"\, "getafe": "#17"}
+X-EU-RANKS:{"real madrid": "#2"\, "getafe": "#18"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261205T205457Z
-LAST-MODIFIED:20261205T205457Z
-SEQUENCE:26
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884687@sports-us-bein-calendar
@@ -1369,7 +1369,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882739@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:⚽ La Liga : Real Madrid [#2] - Levante [#18] — horaire à confi
+SUMMARY:⚽ La Liga : Real Madrid [#2] - Levante [#17] — horaire à confi
  rmer
 DESCRIPTION:Disney+
 LOCATION:Santiago Bernabéu\, Madrid
@@ -1377,12 +1377,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882739
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"real madrid": "#2"\, "levante": "#18"}
+X-EU-RANKS:{"real madrid": "#2"\, "levante": "#17"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261203T081616Z
-LAST-MODIFIED:20261203T081616Z
-SEQUENCE:25
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882740@sports-us-bein-calendar
@@ -1445,19 +1445,19 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884669@sports-us-bein-calendar
 DTSTART:20270116T173000Z
 DTEND:20270116T193000Z
-SUMMARY:⚽ Bundesliga : Eintracht Frankfurt [#7] - Bayern Munich [#2]
+SUMMARY:⚽ Bundesliga : Eintracht Frankfurt [#6] - Bayern Munich [#2]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Deutsche Bank Park\, Frankfurt
 URL:https://www.espn.com/soccer/match/_/gameId/401884669
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"eintracht frankfurt": "#7"\, "bayern munich": "#2"}
+X-EU-RANKS:{"eintracht frankfurt": "#6"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:21
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882730@sports-us-bein-calendar
@@ -1501,7 +1501,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882736@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Real Sociedad [#7] — hor
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Real Sociedad [#8] — hor
  aire à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -1509,12 +1509,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882736
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "real sociedad": "#7"}
+X-EU-RANKS:{"atletico madrid": "#3"\, "real sociedad": "#8"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:17
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:18
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270119T174500Z@sports-us-bein-calendar
@@ -1611,19 +1611,19 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884664@sports-us-bein-calendar
 DTSTART:20270123T143000Z
 DTEND:20270123T163000Z
-SUMMARY:⚽ Bundesliga : VfB Stuttgart [#12] - Bayern Munich [#2]
+SUMMARY:⚽ Bundesliga : VfB Stuttgart [#10] - Bayern Munich [#2]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:MHPArena\, Stuttgart
 URL:https://www.espn.com/soccer/match/_/gameId/401884664
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"vfb stuttgart": "#12"\, "bayern munich": "#2"}
+X-EU-RANKS:{"vfb stuttgart": "#10"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:23
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882719@sports-us-bein-calendar
@@ -1807,20 +1807,20 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884646@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - SV Elversberg [#10] — horai
- re à confirmer
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - SV Elversberg [#8] — horair
+ e à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
 URL:https://www.espn.com/soccer/match/_/gameId/401884646
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#2"\, "sv elversberg": "#10"}
+X-EU-RANKS:{"bayern munich": "#2"\, "sv elversberg": "#8"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:23
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884631@sports-us-bein-calendar
@@ -1845,7 +1845,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882687@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:⚽ La Liga : Villarreal [#8] - FC Barcelone [#1] — horaire à co
+SUMMARY:⚽ La Liga : Villarreal [#6] - FC Barcelone [#1] — horaire à co
  nfirmer
 DESCRIPTION:Disney+
 LOCATION:Estadio de la Cerámica\, Villarreal
@@ -1853,18 +1853,18 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882687
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"villarreal": "#8"\, "barcelona": "#1"}
+X-EU-RANKS:{"villarreal": "#6"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:25
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882691@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:⚽ La Liga : Real Madrid [#2] - Athletic Club [#6] — horaire à 
+SUMMARY:⚽ La Liga : Real Madrid [#2] - Athletic Club [#7] — horaire à 
  confirmer
 DESCRIPTION:Disney+
 LOCATION:Santiago Bernabéu\, Madrid
@@ -1872,12 +1872,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882691
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"real madrid": "#2"\, "athletic club": "#6"}
+X-EU-RANKS:{"real madrid": "#2"\, "athletic club": "#7"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:24
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:25
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882693@sports-us-bein-calendar
@@ -1902,7 +1902,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884628@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - FC Augsburg [#8] — horaire 
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - FC Augsburg [#9] — horaire 
  à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
@@ -1910,12 +1910,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884628
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#2"\, "fc augsburg": "#8"}
+X-EU-RANKS:{"bayern munich": "#2"\, "fc augsburg": "#9"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:22
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882678@sports-us-bein-calendar
@@ -1940,7 +1940,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882681@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:⚽ La Liga : FC Barcelone [#1] - Levante [#18] — horaire à conf
+SUMMARY:⚽ La Liga : FC Barcelone [#1] - Levante [#17] — horaire à conf
  irmer
 DESCRIPTION:Disney+
 LOCATION:Spotify Camp Nou\, Barcelone
@@ -1948,12 +1948,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882681
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"barcelona": "#1"\, "levante": "#18"}
+X-EU-RANKS:{"barcelona": "#1"\, "levante": "#17"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261201T031157Z
-LAST-MODIFIED:20261201T031157Z
-SEQUENCE:21
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882684@sports-us-bein-calendar
@@ -2035,7 +2035,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882676@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:⚽ La Liga : Athletic Club [#6] - FC Barcelone [#1] — horaire à
+SUMMARY:⚽ La Liga : Athletic Club [#7] - FC Barcelone [#1] — horaire à
   confirmer
 DESCRIPTION:Disney+
 LOCATION:San Mamés\, Bilbao — Athletic Club
@@ -2043,12 +2043,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882676
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"athletic club": "#6"\, "barcelona": "#1"}
+X-EU-RANKS:{"athletic club": "#7"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:22
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884610@sports-us-bein-calendar
@@ -2092,7 +2092,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882657@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:⚽ La Liga : Villarreal [#8] - Real Madrid [#2] — horaire à con
+SUMMARY:⚽ La Liga : Villarreal [#6] - Real Madrid [#2] — horaire à con
  firmer
 DESCRIPTION:Disney+
 LOCATION:Estadio de la Cerámica\, Villarreal
@@ -2100,12 +2100,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882657
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"villarreal": "#8"\, "real madrid": "#2"}
+X-EU-RANKS:{"villarreal": "#6"\, "real madrid": "#2"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:27
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882661@sports-us-bein-calendar
@@ -2149,20 +2149,20 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884592@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Mainz [#9] — horaire à con
- firmer
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Mainz [#12] — horaire à co
+ nfirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
 URL:https://www.espn.com/soccer/match/_/gameId/401884592
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#2"\, "mainz": "#9"}
+X-EU-RANKS:{"bayern munich": "#2"\, "mainz": "#12"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:26
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882647@sports-us-bein-calendar
@@ -2225,7 +2225,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884576@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:⚽ Bundesliga : FC Cologne [#13] - Bayern Munich [#2] — horaire 
+SUMMARY:⚽ Bundesliga : FC Cologne [#11] - Bayern Munich [#2] — horaire 
  à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:RheinEnergieStadion\, Cologne
@@ -2233,12 +2233,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884576
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"fc cologne": "#13"\, "bayern munich": "#2"}
+X-EU-RANKS:{"fc cologne": "#11"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:26
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882641@sports-us-bein-calendar
@@ -2282,7 +2282,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882646@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Getafe [#17] — horaire 
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Getafe [#18] — horaire 
  à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -2290,18 +2290,18 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882646
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "getafe": "#17"}
+X-EU-RANKS:{"atletico madrid": "#3"\, "getafe": "#18"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261203T081616Z
-LAST-MODIFIED:20261203T081616Z
-SEQUENCE:28
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884574@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Hamburg SV [#11] — horaire 
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Hamburg SV [#13] — horaire 
  à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
@@ -2309,12 +2309,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884574
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#2"\, "hamburg sv": "#11"}
+X-EU-RANKS:{"bayern munich": "#2"\, "hamburg sv": "#13"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:27
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882628@sports-us-bein-calendar
@@ -2415,7 +2415,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882625@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Levante [#18] — horaire 
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Levante [#17] — horaire 
  à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -2423,12 +2423,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882625
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "levante": "#18"}
+X-EU-RANKS:{"atletico madrid": "#3"\, "levante": "#17"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261203T081616Z
-LAST-MODIFIED:20261203T081616Z
-SEQUENCE:25
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884556@sports-us-bein-calendar
@@ -2453,7 +2453,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882610@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:⚽ La Liga : Getafe [#17] - Real Madrid [#2] — horaire à confir
+SUMMARY:⚽ La Liga : Getafe [#18] - Real Madrid [#2] — horaire à confir
  mer
 DESCRIPTION:Disney+
 LOCATION:Estadio Coliseum\, Getafe
@@ -2461,12 +2461,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882610
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"getafe": "#17"\, "real madrid": "#2"}
+X-EU-RANKS:{"getafe": "#18"\, "real madrid": "#2"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261203T081616Z
-LAST-MODIFIED:20261203T081616Z
-SEQUENCE:25
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882611@sports-us-bein-calendar
@@ -2510,7 +2510,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882597@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:⚽ La Liga : Villarreal [#8] - Atlético de Madrid [#3] — horair
+SUMMARY:⚽ La Liga : Villarreal [#6] - Atlético de Madrid [#3] — horair
  e à confirmer
 DESCRIPTION:Disney+
 LOCATION:Estadio de la Cerámica\, Villarreal
@@ -2518,12 +2518,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882597
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"villarreal": "#8"\, "atletico madrid": "#3"}
+X-EU-RANKS:{"villarreal": "#6"\, "atletico madrid": "#3"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:29
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882600@sports-us-bein-calendar
@@ -2567,7 +2567,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884540@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:⚽ Bundesliga : Werder Bremen [#6] - Bayern Munich [#2] — horair
+SUMMARY:⚽ Bundesliga : Werder Bremen [#7] - Bayern Munich [#2] — horair
  e à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Weserstadion\, Bremen
@@ -2575,18 +2575,18 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884540
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"werder bremen": "#6"\, "bayern munich": "#2"}
+X-EU-RANKS:{"werder bremen": "#7"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:20
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:21
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882590@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:⚽ La Liga : Levante [#18] - Real Madrid [#2] — horaire à confi
+SUMMARY:⚽ La Liga : Levante [#17] - Real Madrid [#2] — horaire à confi
  rmer
 DESCRIPTION:Disney+
 LOCATION:Estadi Ciutat de València\, Manises — Levante
@@ -2594,12 +2594,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882590
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"levante": "#18"\, "real madrid": "#2"}
+X-EU-RANKS:{"levante": "#17"\, "real madrid": "#2"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261203T081616Z
-LAST-MODIFIED:20261203T081616Z
-SEQUENCE:25
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882591@sports-us-bein-calendar
@@ -2719,7 +2719,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882568@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-SUMMARY:⚽ La Liga : Real Sociedad [#7] - FC Barcelone [#1] — horaire à
+SUMMARY:⚽ La Liga : Real Sociedad [#8] - FC Barcelone [#1] — horaire à
   confirmer
 DESCRIPTION:Disney+
 LOCATION:Reale Arena\, San Sebastian — Real Sociedad
@@ -2727,12 +2727,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882568
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"real sociedad": "#7"\, "barcelona": "#1"}
+X-EU-RANKS:{"real sociedad": "#8"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:12
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882569@sports-us-bein-calendar
@@ -2776,19 +2776,19 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884500@sports-us-bein-calendar
 DTSTART:20270522T133000Z
 DTEND:20270522T153000Z
-SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Eintracht Frankfurt [#7]
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Eintracht Frankfurt [#6]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
 URL:https://www.espn.com/soccer/match/_/gameId/401884500
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#2"\, "eintracht frankfurt": "#7"}
+X-EU-RANKS:{"bayern munich": "#2"\, "eintracht frankfurt": "#6"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:20
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:21
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882562@sports-us-bein-calendar
@@ -2813,7 +2813,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882565@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Athletic Club [#6] — hor
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Athletic Club [#7] — hor
  aire à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -2821,12 +2821,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882565
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "athletic club": "#6"}
+X-EU-RANKS:{"atletico madrid": "#3"\, "athletic club": "#7"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261210T034049Z
-LAST-MODIFIED:20261210T034049Z
-SEQUENCE:28
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882566@sports-us-bein-calendar
@@ -2870,7 +2870,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882552@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:⚽ La Liga : Getafe [#17] - FC Barcelone [#1] — horaire à confi
+SUMMARY:⚽ La Liga : Getafe [#18] - FC Barcelone [#1] — horaire à confi
  rmer
 DESCRIPTION:Disney+
 LOCATION:Estadio Coliseum\, Getafe
@@ -2878,12 +2878,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882552
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"getafe": "#17"\, "barcelona": "#1"}
+X-EU-RANKS:{"getafe": "#18"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261201T031157Z
-LAST-MODIFIED:20261201T031157Z
-SEQUENCE:24
+DTSTAMP:20261213T045505Z
+LAST-MODIFIED:20261213T045505Z
+SEQUENCE:25
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882555@sports-us-bein-calendar
