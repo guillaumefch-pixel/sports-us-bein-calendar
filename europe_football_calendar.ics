@@ -1296,37 +1296,37 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882750@sports-us-bein-calendar
 DTSTART:20270102T130000Z
 DTEND:20270102T150000Z
-SUMMARY:⚽ La Liga : Rayo Vallecano [#13] - Atlético de Madrid [#3]
+SUMMARY:⚽ La Liga : Rayo Vallecano [#14] - Atlético de Madrid [#3]
 DESCRIPTION:Disney+
 LOCATION:Estadio de Vallecas\, Madrid — Rayo Vallecano
 URL:https://www.espn.com/soccer/match/_/gameId/401882750
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"rayo vallecano": "#13"\, "atletico madrid": "#3"}
+X-EU-RANKS:{"rayo vallecano": "#14"\, "atletico madrid": "#3"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:29
+DTSTAMP:20261215T142601Z
+LAST-MODIFIED:20261215T142601Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882754@sports-us-bein-calendar
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
-SUMMARY:⚽ La Liga : Espanyol [#14] - FC Barcelone [#1]
+SUMMARY:⚽ La Liga : Espanyol [#13] - FC Barcelone [#1]
 DESCRIPTION:Disney+
 LOCATION:RCDE Stadium\, Barcelone — Espanyol
 URL:https://www.espn.com/soccer/match/_/gameId/401882754
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"espanyol": "#14"\, "barcelona": "#1"}
+X-EU-RANKS:{"espanyol": "#13"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:23
+DTSTAMP:20261215T142601Z
+LAST-MODIFIED:20261215T142601Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882749@sports-us-bein-calendar
@@ -1750,7 +1750,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882709@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:⚽ La Liga : Rayo Vallecano [#13] - Real Madrid [#2] — horaire 
+SUMMARY:⚽ La Liga : Rayo Vallecano [#14] - Real Madrid [#2] — horaire 
  à confirmer
 DESCRIPTION:Disney+
 LOCATION:Estadio de Vallecas\, Madrid — Rayo Vallecano
@@ -1758,12 +1758,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882709
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"rayo vallecano": "#13"\, "real madrid": "#2"}
+X-EU-RANKS:{"rayo vallecano": "#14"\, "real madrid": "#2"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:27
+DTSTAMP:20261215T142601Z
+LAST-MODIFIED:20261215T142601Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882713@sports-us-bein-calendar
@@ -1788,7 +1788,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882716@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Espanyol [#14] — horaire
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Espanyol [#13] — horaire
   à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -1796,12 +1796,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882716
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "espanyol": "#14"}
+X-EU-RANKS:{"atletico madrid": "#3"\, "espanyol": "#13"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:28
+DTSTAMP:20261215T142601Z
+LAST-MODIFIED:20261215T142601Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884646@sports-us-bein-calendar
@@ -2168,7 +2168,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882647@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:⚽ La Liga : Real Madrid [#2] - Espanyol [#14] — horaire à conf
+SUMMARY:⚽ La Liga : Real Madrid [#2] - Espanyol [#13] — horaire à conf
  irmer
 DESCRIPTION:Disney+
 LOCATION:Santiago Bernabéu\, Madrid
@@ -2176,12 +2176,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882647
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"real madrid": "#2"\, "espanyol": "#14"}
+X-EU-RANKS:{"real madrid": "#2"\, "espanyol": "#13"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:26
+DTSTAMP:20261215T142601Z
+LAST-MODIFIED:20261215T142601Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882648@sports-us-bein-calendar
@@ -2244,7 +2244,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882641@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:⚽ La Liga : Rayo Vallecano [#13] - FC Barcelone [#1] — horaire 
+SUMMARY:⚽ La Liga : Rayo Vallecano [#14] - FC Barcelone [#1] — horaire 
  à confirmer
 DESCRIPTION:Disney+
 LOCATION:Estadio de Vallecas\, Madrid — Rayo Vallecano
@@ -2252,12 +2252,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882641
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"rayo vallecano": "#13"\, "barcelona": "#1"}
+X-EU-RANKS:{"rayo vallecano": "#14"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:26
+DTSTAMP:20261215T142601Z
+LAST-MODIFIED:20261215T142601Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882645@sports-us-bein-calendar
@@ -2472,7 +2472,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882611@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:⚽ La Liga : FC Barcelone [#1] - Espanyol [#14] — horaire à con
+SUMMARY:⚽ La Liga : FC Barcelone [#1] - Espanyol [#13] — horaire à con
  firmer
 DESCRIPTION:Disney+
 LOCATION:Spotify Camp Nou\, Barcelone
@@ -2480,12 +2480,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882611
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"barcelona": "#1"\, "espanyol": "#14"}
+X-EU-RANKS:{"barcelona": "#1"\, "espanyol": "#13"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:23
+DTSTAMP:20261215T142601Z
+LAST-MODIFIED:20261215T142601Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882615@sports-us-bein-calendar
@@ -2757,7 +2757,7 @@ BEGIN:VEVENT
 UID:europe-esp.1-401882576@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Rayo Vallecano [#13] — h
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Rayo Vallecano [#14] — h
  oraire à confirmer
 DESCRIPTION:Disney+
 LOCATION:Riyadh Air Metropolitano\, Madrid
@@ -2765,12 +2765,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882576
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "rayo vallecano": "#13"}
+X-EU-RANKS:{"atletico madrid": "#3"\, "rayo vallecano": "#14"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:29
+DTSTAMP:20261215T142601Z
+LAST-MODIFIED:20261215T142601Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884500@sports-us-bein-calendar
