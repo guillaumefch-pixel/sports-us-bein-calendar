@@ -1347,6 +1347,24 @@ LAST-MODIFIED:20261213T045505Z
 SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
+UID:europe-esp.1-401882744@sports-us-bein-calendar
+DTSTART:20270109T130000Z
+DTEND:20270109T150000Z
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Racing Santander [#10]
+DESCRIPTION:Disney+
+LOCATION:Riyadh Air Metropolitano\, Madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882744
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-EU-LEAGUE:esp.1
+X-EU-RANKS:{"atletico madrid": "#3"\, "racing santander": "#10"}
+X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
+ -laliga-ea-sports-en-francia
+DTSTAMP:20261216T212348Z
+LAST-MODIFIED:20261216T212348Z
+SEQUENCE:31
+END:VEVENT
+BEGIN:VEVENT
 UID:europe-ger.1-401884687@sports-us-bein-calendar
 DTSTART:20270109T173000Z
 DTEND:20270109T193000Z
@@ -1367,60 +1385,39 @@ SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882739@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:⚽ La Liga : Real Madrid [#2] - Levante [#17] — horaire à confi
- rmer
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:⚽ La Liga : Real Madrid [#2] - Levante [#17]
 DESCRIPTION:Disney+
 LOCATION:Santiago Bernabéu\, Madrid
 URL:https://www.espn.com/soccer/match/_/gameId/401882739
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
 X-EU-RANKS:{"real madrid": "#2"\, "levante": "#17"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261213T045505Z
-LAST-MODIFIED:20261213T045505Z
-SEQUENCE:26
+DTSTAMP:20261216T212348Z
+LAST-MODIFIED:20261216T212348Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882740@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:⚽ La Liga : Osasuna [#12] - FC Barcelone [#1] — horaire à conf
- irmer
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+SUMMARY:⚽ La Liga : Osasuna [#12] - FC Barcelone [#1]
 DESCRIPTION:Disney+
 LOCATION:El Sadar\, Pamplona — Osasuna
 URL:https://www.espn.com/soccer/match/_/gameId/401882740
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
 X-EU-RANKS:{"osasuna": "#12"\, "barcelona": "#1"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:24
-END:VEVENT
-BEGIN:VEVENT
-UID:europe-esp.1-401882744@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Racing Santander [#10] —
-  horaire à confirmer
-DESCRIPTION:Disney+
-LOCATION:Riyadh Air Metropolitano\, Madrid
-URL:https://www.espn.com/soccer/match/_/gameId/401882744
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "racing santander": "#10"}
-X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
- -laliga-ea-sports-en-francia
-DTSTAMP:20261206T205601Z
-LAST-MODIFIED:20261206T205601Z
-SEQUENCE:30
+DTSTAMP:20261216T212348Z
+LAST-MODIFIED:20261216T212348Z
+SEQUENCE:25
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884682@sports-us-bein-calendar
