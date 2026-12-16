@@ -1137,7 +1137,7 @@ UID:pl-espn-401878733@sports-us-bein-calendar
 DTSTART:20261226T173000Z
 DTEND:20261226T193000Z
 SUMMARY:⚽ Premier League : Hull City [#6] - Liverpool [#4]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+
 LOCATION:The MKM Stadium\, Hull
 URL:https://www.espn.com/soccer/match/_/gameId/401878733
 STATUS:CONFIRMED
@@ -1146,16 +1146,16 @@ X-PL-HOME:Hull City
 X-PL-AWAY:Liverpool
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261215T142113Z
-LAST-MODIFIED:20261215T142113Z
-SEQUENCE:28
+DTSTAMP:20261216T084707Z
+LAST-MODIFIED:20261216T084707Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878732@sports-us-bein-calendar
 DTSTART:20261226T200000Z
 DTEND:20261226T220000Z
 SUMMARY:⚽ Premier League : Newcastle United [#10] - Manchester City [#2]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+
 LOCATION:St. James' Park\, Newcastle-upon-Tyne — Newcastle United
 URL:https://www.espn.com/soccer/match/_/gameId/401878732
 STATUS:CONFIRMED
@@ -1164,9 +1164,9 @@ X-PL-HOME:Newcastle United
 X-PL-AWAY:Manchester City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261215T142113Z
-LAST-MODIFIED:20261215T142113Z
-SEQUENCE:24
+DTSTAMP:20261216T084707Z
+LAST-MODIFIED:20261216T084707Z
+SEQUENCE:25
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878736@sports-us-bein-calendar
