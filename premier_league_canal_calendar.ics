@@ -1173,7 +1173,7 @@ UID:pl-espn-401878736@sports-us-bein-calendar
 DTSTART:20261227T140000Z
 DTEND:20261227T160000Z
 SUMMARY:⚽ Premier League : Coventry City [#15] - Chelsea [#8]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Coventry Building Society Arena\, Coventry
 URL:https://www.espn.com/soccer/match/_/gameId/401878736
 STATUS:CONFIRMED
@@ -1182,9 +1182,9 @@ X-PL-HOME:Coventry City
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261215T142113Z
-LAST-MODIFIED:20261215T142113Z
-SEQUENCE:33
+DTSTAMP:20261217T134119Z
+LAST-MODIFIED:20261217T134119Z
+SEQUENCE:34
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879195@sports-us-bein-calendar
@@ -1192,7 +1192,7 @@ DTSTART:20261227T163000Z
 DTEND:20261227T183000Z
 SUMMARY:⚽ Premier League : Manchester United [#19] - Nottingham Forest [#
  14]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Old Trafford\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879195
 STATUS:CONFIRMED
@@ -1201,16 +1201,16 @@ X-PL-HOME:Manchester United
 X-PL-AWAY:Nottingham Forest
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261213T220837Z
-LAST-MODIFIED:20261213T220837Z
-SEQUENCE:22
+DTSTAMP:20261217T134119Z
+LAST-MODIFIED:20261217T134119Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878735@sports-us-bein-calendar
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:⚽ Premier League : Crystal Palace [#20] - Arsenal [#1]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Selhurst Park\, Londres — Crystal Palace
 URL:https://www.espn.com/soccer/match/_/gameId/401878735
 STATUS:CONFIRMED
@@ -1219,9 +1219,9 @@ X-PL-HOME:Crystal Palace
 X-PL-AWAY:Arsenal
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261108T222502Z
-LAST-MODIFIED:20261108T222502Z
-SEQUENCE:15
+DTSTAMP:20261217T134119Z
+LAST-MODIFIED:20261217T134119Z
+SEQUENCE:16
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879186@sports-us-bein-calendar
