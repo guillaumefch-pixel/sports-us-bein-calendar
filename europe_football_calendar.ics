@@ -1369,19 +1369,19 @@ UID:europe-ger.1-401884687@sports-us-bein-calendar
 DTSTART:20270109T173000Z
 DTEND:20270109T193000Z
 SUMMARY:⚽ Bundesliga : Borussia Mönchengladbach [#18] - Bayern Munich [#
- 4]
+ 2]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:BORUSSIA-PARK\, Mönchengladbach
 URL:https://www.espn.com/soccer/match/_/gameId/401884687
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"borussia monchengladbach": "#18"\, "bayern munich": "#4"}
+X-EU-RANKS:{"borussia monchengladbach": "#18"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:13
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:14
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882739@sports-us-bein-calendar
@@ -1423,7 +1423,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884682@sports-us-bein-calendar
 DTSTART:20270113T193000Z
 DTEND:20270113T213000Z
-SUMMARY:🔥🔥 ⚽ Bundesliga : Bayern Munich [#4] - Bayer Leverkusen [#2
+SUMMARY:🔥🔥 ⚽ Bundesliga : Bayern Munich [#2] - Bayer Leverkusen [#3
  ]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
@@ -1431,30 +1431,30 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884682
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "bayer leverkusen": "#2"}
+X-EU-RANKS:{"bayern munich": "#2"\, "bayer leverkusen": "#3"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:19
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:20
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884669@sports-us-bein-calendar
 DTSTART:20270116T173000Z
 DTEND:20270116T193000Z
-SUMMARY:⚽ Bundesliga : Eintracht Frankfurt [#6] - Bayern Munich [#4]
+SUMMARY:⚽ Bundesliga : Eintracht Frankfurt [#6] - Bayern Munich [#2]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Deutsche Bank Park\, Frankfurt
 URL:https://www.espn.com/soccer/match/_/gameId/401884669
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"eintracht frankfurt": "#6"\, "bayern munich": "#4"}
+X-EU-RANKS:{"eintracht frankfurt": "#6"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:23
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882730@sports-us-bein-calendar
@@ -1608,19 +1608,19 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884664@sports-us-bein-calendar
 DTSTART:20270123T143000Z
 DTEND:20270123T163000Z
-SUMMARY:⚽ Bundesliga : VfB Stuttgart [#10] - Bayern Munich [#4]
+SUMMARY:⚽ Bundesliga : VfB Stuttgart [#10] - Bayern Munich [#2]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:MHPArena\, Stuttgart
 URL:https://www.espn.com/soccer/match/_/gameId/401884664
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"vfb stuttgart": "#10"\, "bayern munich": "#4"}
+X-EU-RANKS:{"vfb stuttgart": "#10"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:25
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882719@sports-us-bein-calendar
@@ -1726,22 +1726,21 @@ SEQUENCE:15
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884655@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - Schalke 04 [#16] — horaire 
- à confirmer
+DTSTART:20270130T173000Z
+DTEND:20270130T193000Z
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Schalke 04 [#16]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
 URL:https://www.espn.com/soccer/match/_/gameId/401884655
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "schalke 04": "#16"}
+X-EU-RANKS:{"bayern munich": "#2"\, "schalke 04": "#16"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:16
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:17
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882709@sports-us-bein-calendar
@@ -1802,41 +1801,39 @@ SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884646@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - SV Elversberg [#8] — horair
- e à confirmer
+DTSTART:20270207T143000Z
+DTEND:20270207T163000Z
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - SV Elversberg [#8]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
 URL:https://www.espn.com/soccer/match/_/gameId/401884646
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "sv elversberg": "#8"}
+X-EU-RANKS:{"bayern munich": "#2"\, "sv elversberg": "#8"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:25
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884631@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:⚽ Bundesliga : 1. FC Union Berlin [#17] - Bayern Munich [#4] — 
- horaire à confirmer
+DTSTART:20270213T143000Z
+DTEND:20270213T163000Z
+SUMMARY:⚽ Bundesliga : 1. FC Union Berlin [#17] - Bayern Munich [#2]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Stadion An der Alten Försterei\, Berlin
 URL:https://www.espn.com/soccer/match/_/gameId/401884631
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"1 fc union berlin": "#17"\, "bayern munich": "#4"}
+X-EU-RANKS:{"1 fc union berlin": "#17"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:15
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:16
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882687@sports-us-bein-calendar
@@ -1897,22 +1894,21 @@ SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884628@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - FC Augsburg [#9] — horaire 
- à confirmer
+DTSTART:20270220T143000Z
+DTEND:20270220T163000Z
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - FC Augsburg [#9]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
 URL:https://www.espn.com/soccer/match/_/gameId/401884628
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "fc augsburg": "#9"}
+X-EU-RANKS:{"bayern munich": "#2"\, "fc augsburg": "#9"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:24
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:25
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882678@sports-us-bein-calendar
@@ -1975,7 +1971,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884618@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:🔥🔥 ⚽ Bundesliga : RB Leipzig [#5] - Bayern Munich [#4] — 
+SUMMARY:🔥🔥 ⚽ Bundesliga : RB Leipzig [#5] - Bayern Munich [#2] — 
  horaire à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Red Bull Arena\, Leipzig
@@ -1983,12 +1979,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884618
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"rb leipzig": "#5"\, "bayern munich": "#4"}
+X-EU-RANKS:{"rb leipzig": "#5"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:22
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882668@sports-us-bein-calendar
@@ -2051,7 +2047,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884610@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - SC Freiburg [#3] — horaire 
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - SC Freiburg [#4] — horaire 
  à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
@@ -2059,31 +2055,31 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884610
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "sc freiburg": "#3"}
+X-EU-RANKS:{"bayern munich": "#2"\, "sc freiburg": "#4"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:14
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:15
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-ger.1-401884601@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:🔥🔥🔥 ⚽ Bundesliga : Borussia Dortmund [#1] - Bayern Munic
- h [#4] — Der Klassiker — horaire à confirmer
+ h [#2] — Der Klassiker — horaire à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Signal Iduna Park\, Aue — Borussia Dortmund
 URL:https://www.espn.com/soccer/match/_/gameId/401884601
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"borussia dortmund": "#1"\, "bayern munich": "#4"}
+X-EU-RANKS:{"borussia dortmund": "#1"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:13
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:14
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882657@sports-us-bein-calendar
@@ -2146,7 +2142,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884592@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - Mainz [#12] — horaire à co
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Mainz [#12] — horaire à co
  nfirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
@@ -2154,12 +2150,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884592
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "mainz": "#12"}
+X-EU-RANKS:{"bayern munich": "#2"\, "mainz": "#12"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:28
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882647@sports-us-bein-calendar
@@ -2222,7 +2218,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884576@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:⚽ Bundesliga : FC Cologne [#11] - Bayern Munich [#4] — horaire 
+SUMMARY:⚽ Bundesliga : FC Cologne [#11] - Bayern Munich [#2] — horaire 
  à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:RheinEnergieStadion\, Cologne
@@ -2230,12 +2226,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884576
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"fc cologne": "#11"\, "bayern munich": "#4"}
+X-EU-RANKS:{"fc cologne": "#11"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:28
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882641@sports-us-bein-calendar
@@ -2298,7 +2294,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884574@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - Hamburg SV [#14] — horaire 
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Hamburg SV [#14] — horaire 
  à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
@@ -2306,12 +2302,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884574
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "hamburg sv": "#14"}
+X-EU-RANKS:{"bayern munich": "#2"\, "hamburg sv": "#14"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:29
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882628@sports-us-bein-calendar
@@ -2355,7 +2351,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884557@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:⚽ Bundesliga : SC Paderborn 07 [#15] - Bayern Munich [#4] — hor
+SUMMARY:⚽ Bundesliga : SC Paderborn 07 [#15] - Bayern Munich [#2] — hor
  aire à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Home Deluxe Arena\, Paderborn
@@ -2363,12 +2359,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884557
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"sc paderborn 07": "#15"\, "bayern munich": "#4"}
+X-EU-RANKS:{"sc paderborn 07": "#15"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:27
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882621@sports-us-bein-calendar
@@ -2431,7 +2427,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884556@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - TSG Hoffenheim [#13] — hora
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - TSG Hoffenheim [#13] — hora
  ire à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
@@ -2439,12 +2435,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884556
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "tsg hoffenheim": "#13"}
+X-EU-RANKS:{"bayern munich": "#2"\, "tsg hoffenheim": "#13"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:25
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882610@sports-us-bein-calendar
@@ -2564,7 +2560,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884540@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:⚽ Bundesliga : Werder Bremen [#7] - Bayern Munich [#4] — horair
+SUMMARY:⚽ Bundesliga : Werder Bremen [#7] - Bayern Munich [#2] — horair
  e à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Weserstadion\, Bremen
@@ -2572,12 +2568,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884540
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"werder bremen": "#7"\, "bayern munich": "#4"}
+X-EU-RANKS:{"werder bremen": "#7"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:22
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882590@sports-us-bein-calendar
@@ -2640,7 +2636,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884538@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - Borussia Mönchengladbach [#1
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Borussia Mönchengladbach [#1
  8] — horaire à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
@@ -2648,12 +2644,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884538
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "borussia monchengladbach": "#18"}
+X-EU-RANKS:{"bayern munich": "#2"\, "borussia monchengladbach": "#18"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:12
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882578@sports-us-bein-calendar
@@ -2697,7 +2693,7 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884526@sports-us-bein-calendar
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:🔥🔥 ⚽ Bundesliga : Bayer Leverkusen [#2] - Bayern Munich [#4
+SUMMARY:🔥🔥 ⚽ Bundesliga : Bayer Leverkusen [#3] - Bayern Munich [#2
  ] — horaire à confirmer
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:BayArena\, Leverkusen
@@ -2705,12 +2701,12 @@ URL:https://www.espn.com/soccer/match/_/gameId/401884526
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayer leverkusen": "#2"\, "bayern munich": "#4"}
+X-EU-RANKS:{"bayer leverkusen": "#3"\, "bayern munich": "#2"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:18
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:19
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882568@sports-us-bein-calendar
@@ -2773,19 +2769,19 @@ BEGIN:VEVENT
 UID:europe-ger.1-401884500@sports-us-bein-calendar
 DTSTART:20270522T133000Z
 DTEND:20270522T153000Z
-SUMMARY:⚽ Bundesliga : Bayern Munich [#4] - Eintracht Frankfurt [#6]
+SUMMARY:⚽ Bundesliga : Bayern Munich [#2] - Eintracht Frankfurt [#6]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Allianz Arena\, Munich
 URL:https://www.espn.com/soccer/match/_/gameId/401884500
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:ger.1
-X-EU-RANKS:{"bayern munich": "#4"\, "eintracht frankfurt": "#6"}
+X-EU-RANKS:{"bayern munich": "#2"\, "eintracht frankfurt": "#6"}
 X-EU-RIGHTS:https://beinregie.beinsports.com/bein-sports-bundesliga-renouve
  llent-accord-exclusif/
-DTSTAMP:20261213T221651Z
-LAST-MODIFIED:20261213T221651Z
-SEQUENCE:22
+DTSTAMP:20261218T222629Z
+LAST-MODIFIED:20261218T222629Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882562@sports-us-bein-calendar
