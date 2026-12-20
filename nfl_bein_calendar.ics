@@ -1537,58 +1537,44 @@ BEGIN:VEVENT
 UID:nfl-20261225-houston-texans-philadelphia-eagles@sports-us-bein-calendar
 DTSTART:20261225T011500Z
 DTEND:20261225T051500Z
-SUMMARY:🏈 NFL : Philadelphia Eagles [4W/9L] - Houston Texans [5W/8L]
+SUMMARY:🏈 NFL : Philadelphia Eagles [4W/10L] - Houston Texans [5W/8L]
 DESCRIPTION:beIN SPORTS 1
 LOCATION:Lincoln Financial Field\, Philadelphia
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261217T131609Z
-LAST-MODIFIED:20261217T131609Z
-SEQUENCE:23
+DTSTAMP:20261220T051019Z
+LAST-MODIFIED:20261220T051019Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-netflix-2026-bears-packers@sports-us-bein-calendar
 DTSTART:20261225T180000Z
 DTEND:20261225T220000Z
-SUMMARY:🔥🔥🔥 🏈 NFL : Chicago Bears [11W/2L] - Green Bay Packers 
+SUMMARY:🔥🔥🔥 🏈 NFL : Chicago Bears [11W/3L] - Green Bay Packers 
  [7W/6L]
 DESCRIPTION:Netflix
 LOCATION:Soldier Field\, Chicago
 URL:https://www.netflix.com/tudum/articles/nfl-games-on-netflix
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261214T141827Z
-LAST-MODIFIED:20261214T141827Z
-SEQUENCE:22
+DTSTAMP:20261220T051019Z
+LAST-MODIFIED:20261220T051019Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-netflix-2026-broncos-bills@sports-us-bein-calendar
 DTSTART:20261225T213000Z
 DTEND:20261226T013000Z
-SUMMARY:🏈 NFL : Denver Broncos [10W/3L] - Buffalo Bills [11W/2L]
+SUMMARY:🏈 NFL : Denver Broncos [10W/3L] - Buffalo Bills [12W/2L]
 DESCRIPTION:Netflix
 LOCATION:Empower Field at Mile High\, Denver
 URL:https://www.netflix.com/tudum/articles/nfl-games-on-netflix
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261214T141827Z
-LAST-MODIFIED:20261214T141827Z
-SEQUENCE:25
-END:VEVENT
-BEGIN:VEVENT
-UID:nfl-20261226-los-angeles-rams-seattle-seahawks@sports-us-bein-calendar
-DTSTART:20261226T011500Z
-DTEND:20261226T041500Z
-SUMMARY:🏈 NFL : Seattle Seahawks [8W/5L] - Los Angeles Rams [7W/6L]
-DESCRIPTION:beIN SPORTS 2
-LOCATION:Lumen Field\, Seattle
-URL:https://tv-sports.fr/seattle-seahawks-los-angeles-rams-tv-x1185391
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-DTSTAMP:20261217T131559Z
-LAST-MODIFIED:20261217T131559Z
-SEQUENCE:0
+DTSTAMP:20261220T051019Z
+LAST-MODIFIED:20261220T051019Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-redzone-20261227@sports-us-bein-calendar
@@ -1695,16 +1681,16 @@ UID:nfl-20270104-philadelphia-eagles-san-francisco-49ers@sports-us-bein-cal
  endar
 DTSTART:20270104T012000Z
 DTEND:20270104T052000Z
-SUMMARY:🏈 NFL : San Francisco 49ers [13W/1L] - Philadelphia Eagles [4W/9
- L]
+SUMMARY:🏈 NFL : San Francisco 49ers [13W/1L] - Philadelphia Eagles [4W/1
+ 0L]
 DESCRIPTION:beIN SPORTS (chaîne à confirmer)
 LOCATION:Levi's Stadium\, Santa Clara — San Francisco 49ers
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261218T052947Z
-LAST-MODIFIED:20261218T052947Z
-SEQUENCE:26
+DTSTAMP:20261220T051019Z
+LAST-MODIFIED:20261220T051019Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20270105-green-bay-packers-houston-texans@sports-us-bein-calendar
