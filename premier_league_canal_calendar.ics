@@ -1229,7 +1229,7 @@ DTSTART:20261229T193000Z
 DTEND:20261229T213000Z
 SUMMARY:⚽ Premier League : Tottenham Hotspur [#12] - Brighton & Hove Albi
  on [#4]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ SPORT 360
 LOCATION:Tottenham Hotspur Stadium\, Londres — Tottenham Hotspur
 URL:https://www.espn.com/soccer/match/_/gameId/401879186
 STATUS:CONFIRMED
@@ -1238,16 +1238,16 @@ X-PL-HOME:Tottenham Hotspur
 X-PL-AWAY:Brighton & Hove Albion
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:30
+DTSTAMP:20261220T053323Z
+LAST-MODIFIED:20261220T053323Z
+SEQUENCE:31
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879192@sports-us-bein-calendar
 DTSTART:20261229T201500Z
 DTEND:20261229T221500Z
 SUMMARY:⚽ Premier League : Everton [#13] - Manchester City [#2]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Hill Dickinson Stadium\, Liverpool — Everton
 URL:https://www.espn.com/soccer/match/_/gameId/401879192
 STATUS:CONFIRMED
@@ -1256,9 +1256,9 @@ X-PL-HOME:Everton
 X-PL-AWAY:Manchester City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261203T080610Z
-LAST-MODIFIED:20261203T080610Z
-SEQUENCE:21
+DTSTAMP:20261220T053323Z
+LAST-MODIFIED:20261220T053323Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879188@sports-us-bein-calendar
@@ -1283,7 +1283,7 @@ UID:pl-espn-401879191@sports-us-bein-calendar
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 SUMMARY:⚽ Premier League : Fulham [#16] - Arsenal [#1]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ SPORT 360
 LOCATION:Craven Cottage\, Londres — Fulham
 URL:https://www.espn.com/soccer/match/_/gameId/401879191
 STATUS:CONFIRMED
@@ -1292,9 +1292,9 @@ X-PL-HOME:Fulham
 X-PL-AWAY:Arsenal
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261204T080716Z
-LAST-MODIFIED:20261204T080716Z
-SEQUENCE:20
+DTSTAMP:20261220T053323Z
+LAST-MODIFIED:20261220T053323Z
+SEQUENCE:21
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879189@sports-us-bein-calendar
