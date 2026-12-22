@@ -1608,16 +1608,16 @@ UID:nfl-20261227-kansas-city-chiefs-san-francisco-49ers@sports-us-bein-cale
  ndar
 DTSTART:20261227T213000Z
 DTEND:20261228T003000Z
-SUMMARY:🏈 NFL : Kansas City Chiefs [9W/4L] - San Francisco 49ers [13W/1L
+SUMMARY:🏈 NFL : Kansas City Chiefs [9W/5L] - San Francisco 49ers [13W/1L
  ]
 DESCRIPTION:beIN SPORTS 1
 LOCATION:GEHA Field at Arrowhead Stadium\, Kansas City
 URL:https://tv-sports.fr/kansas-city-chiefs-san-francisco-49ers-tv-x1185393
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261218T052947Z
-LAST-MODIFIED:20261218T052947Z
-SEQUENCE:1
+DTSTAMP:20261222T141110Z
+LAST-MODIFIED:20261222T141110Z
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261228-dallas-cowboys-jacksonville-jaguars@sports-us-bein-calenda
