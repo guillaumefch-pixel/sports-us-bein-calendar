@@ -1117,7 +1117,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878731@sports-us-bein-calendar
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
-SUMMARY:⚽ Premier League : Tottenham Hotspur [#12] - AFC Bournemouth [#10
+SUMMARY:⚽ Premier League : Tottenham Hotspur [#12] - AFC Bournemouth [#11
  ]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Tottenham Hotspur Stadium\, Londres — Tottenham Hotspur
@@ -1128,15 +1128,15 @@ X-PL-HOME:Tottenham Hotspur
 X-PL-AWAY:AFC Bournemouth
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:32
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:33
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878733@sports-us-bein-calendar
 DTSTART:20261226T173000Z
 DTEND:20261226T193000Z
-SUMMARY:⚽ Premier League : Hull City [#8] - Liverpool [#4]
+SUMMARY:⚽ Premier League : Hull City [#9] - Liverpool [#4]
 DESCRIPTION:CANAL+
 LOCATION:The MKM Stadium\, Hull
 URL:https://www.espn.com/soccer/match/_/gameId/401878733
@@ -1146,15 +1146,15 @@ X-PL-HOME:Hull City
 X-PL-AWAY:Liverpool
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:31
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:32
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878732@sports-us-bein-calendar
 DTSTART:20261226T200000Z
 DTEND:20261226T220000Z
-SUMMARY:⚽ Premier League : Newcastle United [#7] - Manchester City [#2]
+SUMMARY:⚽ Premier League : Newcastle United [#8] - Manchester City [#2]
 DESCRIPTION:CANAL+
 LOCATION:St. James' Park\, Newcastle-upon-Tyne — Newcastle United
 URL:https://www.espn.com/soccer/match/_/gameId/401878732
@@ -1164,15 +1164,15 @@ X-PL-HOME:Newcastle United
 X-PL-AWAY:Manchester City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:26
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878736@sports-us-bein-calendar
 DTSTART:20261227T140000Z
 DTEND:20261227T160000Z
-SUMMARY:⚽ Premier League : Coventry City [#15] - Chelsea [#9]
+SUMMARY:⚽ Premier League : Coventry City [#15] - Chelsea [#10]
 DESCRIPTION:CANAL+ FOOT
 LOCATION:Coventry Building Society Arena\, Coventry
 URL:https://www.espn.com/soccer/match/_/gameId/401878736
@@ -1182,9 +1182,9 @@ X-PL-HOME:Coventry City
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:36
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:37
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879195@sports-us-bein-calendar
@@ -1265,7 +1265,7 @@ UID:pl-espn-401879188@sports-us-bein-calendar
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 SUMMARY:⚽ Premier League : Manchester United [#20] - Sunderland [#16]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ LIVE 3
 LOCATION:Old Trafford\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879188
 STATUS:CONFIRMED
@@ -1274,9 +1274,9 @@ X-PL-HOME:Manchester United
 X-PL-AWAY:Sunderland
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:20
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:21
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879191@sports-us-bein-calendar
@@ -1300,8 +1300,8 @@ BEGIN:VEVENT
 UID:pl-espn-401879189@sports-us-bein-calendar
 DTSTART:20261230T201500Z
 DTEND:20261230T221500Z
-SUMMARY:⚽ Premier League : Ipswich Town [#19] - Chelsea [#9]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+SUMMARY:⚽ Premier League : Ipswich Town [#19] - Chelsea [#10]
+DESCRIPTION:CANAL+ LIVE 4
 LOCATION:Portman Road\, Ipswich
 URL:https://www.espn.com/soccer/match/_/gameId/401879189
 STATUS:CONFIRMED
@@ -1310,16 +1310,16 @@ X-PL-HOME:Ipswich Town
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:28
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879194@sports-us-bein-calendar
 DTSTART:20261230T201500Z
 DTEND:20261230T221500Z
-SUMMARY:⚽ Premier League : Aston Villa [#11] - Liverpool [#4]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+SUMMARY:⚽ Premier League : Aston Villa [#7] - Liverpool [#4]
+DESCRIPTION:CANAL+ LIVE 2
 LOCATION:Villa Park\, Birmingham — Aston Villa
 URL:https://www.espn.com/soccer/match/_/gameId/401879194
 STATUS:CONFIRMED
@@ -1328,9 +1328,9 @@ X-PL-HOME:Aston Villa
 X-PL-AWAY:Liverpool
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:29
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878728@sports-us-bein-calendar
@@ -1391,7 +1391,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879183@sports-us-bein-calendar
 DTSTART:20270103T140000Z
 DTEND:20270103T160000Z
-SUMMARY:⚽ Premier League : Chelsea [#9] - Newcastle United [#7]
+SUMMARY:⚽ Premier League : Chelsea [#10] - Newcastle United [#8]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879183
@@ -1401,9 +1401,9 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Newcastle United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:29
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879180@sports-us-bein-calendar
@@ -1482,7 +1482,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879175@sports-us-bein-calendar
 DTSTART:20270106T193000Z
 DTEND:20270106T213000Z
-SUMMARY:⚽ Premier League : Crystal Palace [#18] - Chelsea [#9]
+SUMMARY:⚽ Premier League : Crystal Palace [#18] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Selhurst Park\, Londres — Crystal Palace
 URL:https://www.espn.com/soccer/match/_/gameId/401879175
@@ -1492,9 +1492,9 @@ X-PL-HOME:Crystal Palace
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:26
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879171@sports-us-bein-calendar
@@ -1518,7 +1518,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879170@sports-us-bein-calendar
 DTSTART:20270107T200000Z
 DTEND:20270107T220000Z
-SUMMARY:⚽ Premier League : Manchester United [#20] - Newcastle United [#7
+SUMMARY:⚽ Premier League : Manchester United [#20] - Newcastle United [#8
  ]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Old Trafford\, Manchester
@@ -1529,9 +1529,9 @@ X-PL-HOME:Manchester United
 X-PL-AWAY:Newcastle United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:30
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:31
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878722@sports-us-bein-calendar
@@ -1555,7 +1555,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878723@sports-us-bein-calendar
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
-SUMMARY:⚽ Premier League : Hull City [#8] - Arsenal [#1]
+SUMMARY:⚽ Premier League : Hull City [#9] - Arsenal [#1]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:The MKM Stadium\, Hull
 URL:https://www.espn.com/soccer/match/_/gameId/401878723
@@ -1565,9 +1565,9 @@ X-PL-HOME:Hull City
 X-PL-AWAY:Arsenal
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:30
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:31
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879166@sports-us-bein-calendar
@@ -1591,7 +1591,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879167@sports-us-bein-calendar
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
-SUMMARY:⚽ Premier League : Chelsea [#9] - Sunderland [#16]
+SUMMARY:⚽ Premier League : Chelsea [#10] - Sunderland [#16]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879167
@@ -1601,15 +1601,15 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Sunderland
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:27
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878725@sports-us-bein-calendar
 DTSTART:20270116T173000Z
 DTEND:20270116T193000Z
-SUMMARY:⚽ Premier League : Aston Villa [#11] - Manchester United [#20]
+SUMMARY:⚽ Premier League : Aston Villa [#7] - Manchester United [#20]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Villa Park\, Birmingham — Aston Villa
 URL:https://www.espn.com/soccer/match/_/gameId/401878725
@@ -1619,9 +1619,9 @@ X-PL-HOME:Aston Villa
 X-PL-AWAY:Manchester United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:32
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:33
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879165@sports-us-bein-calendar
@@ -1645,7 +1645,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878720@sports-us-bein-calendar
 DTSTART:20270123T173000Z
 DTEND:20270123T193000Z
-SUMMARY:⚽ Premier League : Arsenal [#1] - Newcastle United [#7]
+SUMMARY:⚽ Premier League : Arsenal [#1] - Newcastle United [#8]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Emirates Stadium\, Londres — Arsenal
 URL:https://www.espn.com/soccer/match/_/gameId/401878720
@@ -1655,9 +1655,9 @@ X-PL-HOME:Arsenal
 X-PL-AWAY:Newcastle United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:28
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879164@sports-us-bein-calendar
@@ -1719,7 +1719,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879160@sports-us-bein-calendar
 DTSTART:20270125T200000Z
 DTEND:20270125T220000Z
-SUMMARY:⚽ Premier League : Leeds United [#5] - Chelsea [#9]
+SUMMARY:⚽ Premier League : Leeds United [#5] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Elland Road\, Leeds
 URL:https://www.espn.com/soccer/match/_/gameId/401879160
@@ -1729,9 +1729,9 @@ X-PL-HOME:Leeds United
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:31
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:32
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879155@sports-us-bein-calendar
@@ -1755,7 +1755,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878714@sports-us-bein-calendar
 DTSTART:20270130T173000Z
 DTEND:20270130T193000Z
-SUMMARY:⚽ Premier League : Chelsea [#9] - Nottingham Forest [#13]
+SUMMARY:⚽ Premier League : Chelsea [#10] - Nottingham Forest [#13]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401878714
@@ -1765,9 +1765,9 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Nottingham Forest
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:34
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:35
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879153@sports-us-bein-calendar
@@ -1845,7 +1845,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879148@sports-us-bein-calendar
 DTSTART:20270206T150000Z
 DTEND:20270206T170000Z
-SUMMARY:🔥 ⚽ Premier League : Manchester United [#20] - Chelsea [#9]
+SUMMARY:🔥 ⚽ Premier League : Manchester United [#20] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Old Trafford\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879148
@@ -1855,9 +1855,9 @@ X-PL-HOME:Manchester United
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:28
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879149@sports-us-bein-calendar
@@ -1936,7 +1936,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879141@sports-us-bein-calendar
 DTSTART:20270210T200000Z
 DTEND:20270210T220000Z
-SUMMARY:⚽ Premier League : Newcastle United [#7] - Chelsea [#9]
+SUMMARY:⚽ Premier League : Newcastle United [#8] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:St. James' Park\, Newcastle-upon-Tyne — Newcastle United
 URL:https://www.espn.com/soccer/match/_/gameId/401879141
@@ -1946,9 +1946,9 @@ X-PL-HOME:Newcastle United
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:29
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879142@sports-us-bein-calendar
@@ -1991,7 +1991,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878703@sports-us-bein-calendar
 DTSTART:20270220T150000Z
 DTEND:20270220T170000Z
-SUMMARY:⚽ Premier League : Liverpool [#4] - Hull City [#8]
+SUMMARY:⚽ Premier League : Liverpool [#4] - Hull City [#9]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Anfield\, Liverpool
 URL:https://www.espn.com/soccer/match/_/gameId/401878703
@@ -2001,15 +2001,15 @@ X-PL-HOME:Liverpool
 X-PL-AWAY:Hull City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:30
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:31
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878704@sports-us-bein-calendar
 DTSTART:20270220T150000Z
 DTEND:20270220T170000Z
-SUMMARY:⚽ Premier League : Chelsea [#9] - Ipswich Town [#19]
+SUMMARY:⚽ Premier League : Chelsea [#10] - Ipswich Town [#19]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401878704
@@ -2019,9 +2019,9 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Ipswich Town
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:28
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878705@sports-us-bein-calendar
@@ -2064,7 +2064,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879135@sports-us-bein-calendar
 DTSTART:20270220T150000Z
 DTEND:20270220T170000Z
-SUMMARY:⚽ Premier League : Manchester City [#2] - Newcastle United [#7]
+SUMMARY:⚽ Premier League : Manchester City [#2] - Newcastle United [#8]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Etihad Stadium\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879135
@@ -2074,9 +2074,9 @@ X-PL-HOME:Manchester City
 X-PL-AWAY:Newcastle United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:25
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879137@sports-us-bein-calendar
@@ -2120,7 +2120,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878698@sports-us-bein-calendar
 DTSTART:20270227T150000Z
 DTEND:20270227T170000Z
-SUMMARY:⚽ Premier League : Hull City [#8] - Manchester City [#2]
+SUMMARY:⚽ Premier League : Hull City [#9] - Manchester City [#2]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:The MKM Stadium\, Hull
 URL:https://www.espn.com/soccer/match/_/gameId/401878698
@@ -2130,9 +2130,9 @@ X-PL-HOME:Hull City
 X-PL-AWAY:Manchester City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:29
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879129@sports-us-bein-calendar
@@ -2156,7 +2156,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879133@sports-us-bein-calendar
 DTSTART:20270227T150000Z
 DTEND:20270227T170000Z
-SUMMARY:⚽ Premier League : Aston Villa [#11] - Chelsea [#9]
+SUMMARY:⚽ Premier League : Aston Villa [#7] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Villa Park\, Birmingham — Aston Villa
 URL:https://www.espn.com/soccer/match/_/gameId/401879133
@@ -2166,9 +2166,9 @@ X-PL-HOME:Aston Villa
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:32
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:33
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878696@sports-us-bein-calendar
@@ -2228,7 +2228,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879125@sports-us-bein-calendar
 DTSTART:20270303T200000Z
 DTEND:20270303T220000Z
-SUMMARY:⚽ Premier League : Liverpool [#4] - Aston Villa [#11]
+SUMMARY:⚽ Premier League : Liverpool [#4] - Aston Villa [#7]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Anfield\, Liverpool
 URL:https://www.espn.com/soccer/match/_/gameId/401879125
@@ -2238,15 +2238,15 @@ X-PL-HOME:Liverpool
 X-PL-AWAY:Aston Villa
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:29
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879126@sports-us-bein-calendar
 DTSTART:20270303T200000Z
 DTEND:20270303T220000Z
-SUMMARY:⚽ Premier League : Chelsea [#9] - Coventry City [#15]
+SUMMARY:⚽ Premier League : Chelsea [#10] - Coventry City [#15]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879126
@@ -2256,15 +2256,15 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Coventry City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:35
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:36
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879128@sports-us-bein-calendar
 DTSTART:20270303T200000Z
 DTEND:20270303T220000Z
-SUMMARY:⚽ Premier League : AFC Bournemouth [#10] - Tottenham Hotspur [#12
+SUMMARY:⚽ Premier League : AFC Bournemouth [#11] - Tottenham Hotspur [#12
  ]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Vitality Stadium\, Bournemouth
@@ -2275,9 +2275,9 @@ X-PL-HOME:AFC Bournemouth
 X-PL-AWAY:Tottenham Hotspur
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:32
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:33
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878690@sports-us-bein-calendar
@@ -2319,7 +2319,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878693@sports-us-bein-calendar
 DTSTART:20270313T150000Z
 DTEND:20270313T170000Z
-SUMMARY:🔥🔥 ⚽ Premier League : Chelsea [#9] - Arsenal [#1]
+SUMMARY:🔥🔥 ⚽ Premier League : Chelsea [#10] - Arsenal [#1]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401878693
@@ -2329,9 +2329,9 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Arsenal
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:23
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879116@sports-us-bein-calendar
@@ -2393,7 +2393,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879110@sports-us-bein-calendar
 DTSTART:20270320T150000Z
 DTEND:20270320T170000Z
-SUMMARY:⚽ Premier League : Hull City [#8] - Chelsea [#9]
+SUMMARY:⚽ Premier League : Hull City [#9] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:The MKM Stadium\, Hull
 URL:https://www.espn.com/soccer/match/_/gameId/401879110
@@ -2403,9 +2403,9 @@ X-PL-HOME:Hull City
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:30
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:31
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879111@sports-us-bein-calendar
@@ -2483,7 +2483,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879100@sports-us-bein-calendar
 DTSTART:20270410T140000Z
 DTEND:20270410T160000Z
-SUMMARY:⚽ Premier League : Manchester United [#20] - Hull City [#8]
+SUMMARY:⚽ Premier League : Manchester United [#20] - Hull City [#9]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Old Trafford\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879100
@@ -2493,15 +2493,15 @@ X-PL-HOME:Manchester United
 X-PL-AWAY:Hull City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:32
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:33
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879101@sports-us-bein-calendar
 DTSTART:20270410T140000Z
 DTEND:20270410T160000Z
-SUMMARY:⚽ Premier League : Liverpool [#4] - Newcastle United [#7]
+SUMMARY:⚽ Premier League : Liverpool [#4] - Newcastle United [#8]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Anfield\, Liverpool
 URL:https://www.espn.com/soccer/match/_/gameId/401879101
@@ -2511,9 +2511,9 @@ X-PL-HOME:Liverpool
 X-PL-AWAY:Newcastle United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:30
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:31
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879103@sports-us-bein-calendar
@@ -2537,7 +2537,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879104@sports-us-bein-calendar
 DTSTART:20270410T140000Z
 DTEND:20270410T160000Z
-SUMMARY:⚽ Premier League : Chelsea [#9] - Fulham [#17]
+SUMMARY:⚽ Premier League : Chelsea [#10] - Fulham [#17]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879104
@@ -2547,15 +2547,15 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Fulham
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:32
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:33
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879106@sports-us-bein-calendar
 DTSTART:20270410T140000Z
 DTEND:20270410T160000Z
-SUMMARY:⚽ Premier League : AFC Bournemouth [#10] - Manchester City [#2]
+SUMMARY:⚽ Premier League : AFC Bournemouth [#11] - Manchester City [#2]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Vitality Stadium\, Bournemouth
 URL:https://www.espn.com/soccer/match/_/gameId/401879106
@@ -2565,9 +2565,9 @@ X-PL-HOME:AFC Bournemouth
 X-PL-AWAY:Manchester City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:24
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:25
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878681@sports-us-bein-calendar
@@ -2591,7 +2591,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878682@sports-us-bein-calendar
 DTSTART:20270417T140000Z
 DTEND:20270417T160000Z
-SUMMARY:⚽ Premier League : Newcastle United [#7] - Tottenham Hotspur [#12
+SUMMARY:⚽ Premier League : Newcastle United [#8] - Tottenham Hotspur [#12
  ]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:St. James' Park\, Newcastle-upon-Tyne — Newcastle United
@@ -2602,15 +2602,15 @@ X-PL-HOME:Newcastle United
 X-PL-AWAY:Tottenham Hotspur
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:33
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:34
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878685@sports-us-bein-calendar
 DTSTART:20270417T140000Z
 DTEND:20270417T160000Z
-SUMMARY:⚽ Premier League : Brighton & Hove Albion [#3] - Chelsea [#9]
+SUMMARY:⚽ Premier League : Brighton & Hove Albion [#3] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:American Express Stadium\, Falmer — Brighton & Hove Albion
 URL:https://www.espn.com/soccer/match/_/gameId/401878685
@@ -2620,15 +2620,15 @@ X-PL-HOME:Brighton & Hove Albion
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:25
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878686@sports-us-bein-calendar
 DTSTART:20270417T140000Z
 DTEND:20270417T160000Z
-SUMMARY:⚽ Premier League : Arsenal [#1] - Aston Villa [#11]
+SUMMARY:⚽ Premier League : Arsenal [#1] - Aston Villa [#7]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Emirates Stadium\, Londres — Arsenal
 URL:https://www.espn.com/soccer/match/_/gameId/401878686
@@ -2638,9 +2638,9 @@ X-PL-HOME:Arsenal
 X-PL-AWAY:Aston Villa
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:29
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879095@sports-us-bein-calendar
@@ -2682,7 +2682,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878677@sports-us-bein-calendar
 DTSTART:20270424T140000Z
 DTEND:20270424T160000Z
-SUMMARY:⚽ Premier League : Tottenham Hotspur [#12] - Hull City [#8]
+SUMMARY:⚽ Premier League : Tottenham Hotspur [#12] - Hull City [#9]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Tottenham Hotspur Stadium\, Londres — Tottenham Hotspur
 URL:https://www.espn.com/soccer/match/_/gameId/401878677
@@ -2692,15 +2692,15 @@ X-PL-HOME:Tottenham Hotspur
 X-PL-AWAY:Hull City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:34
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:35
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878680@sports-us-bein-calendar
 DTSTART:20270424T140000Z
 DTEND:20270424T160000Z
-SUMMARY:⚽ Premier League : AFC Bournemouth [#10] - Arsenal [#1]
+SUMMARY:⚽ Premier League : AFC Bournemouth [#11] - Arsenal [#1]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Vitality Stadium\, Bournemouth
 URL:https://www.espn.com/soccer/match/_/gameId/401878680
@@ -2710,9 +2710,9 @@ X-PL-HOME:AFC Bournemouth
 X-PL-AWAY:Arsenal
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:25
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879091@sports-us-bein-calendar
@@ -2754,7 +2754,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879094@sports-us-bein-calendar
 DTSTART:20270424T140000Z
 DTEND:20270424T160000Z
-SUMMARY:🔥 ⚽ Premier League : Chelsea [#9] - Manchester City [#2]
+SUMMARY:🔥 ⚽ Premier League : Chelsea [#10] - Manchester City [#2]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879094
@@ -2764,15 +2764,15 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Manchester City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:21
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878674@sports-us-bein-calendar
 DTSTART:20270501T140000Z
 DTEND:20270501T160000Z
-SUMMARY:🔥 ⚽ Premier League : Liverpool [#4] - Chelsea [#9]
+SUMMARY:🔥 ⚽ Premier League : Liverpool [#4] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Anfield\, Liverpool
 URL:https://www.espn.com/soccer/match/_/gameId/401878674
@@ -2782,9 +2782,9 @@ X-PL-HOME:Liverpool
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:25
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878675@sports-us-bein-calendar
@@ -2845,8 +2845,8 @@ BEGIN:VEVENT
 UID:pl-espn-401878666@sports-us-bein-calendar
 DTSTART:20270508T140000Z
 DTEND:20270508T160000Z
-SUMMARY:🔥🔥 ⚽ Premier League : Tottenham Hotspur [#12] - Chelsea [#9
- ]
+SUMMARY:🔥🔥 ⚽ Premier League : Tottenham Hotspur [#12] - Chelsea [#1
+ 0]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Tottenham Hotspur Stadium\, Londres — Tottenham Hotspur
 URL:https://www.espn.com/soccer/match/_/gameId/401878666
@@ -2856,9 +2856,9 @@ X-PL-HOME:Tottenham Hotspur
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:33
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:34
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878668@sports-us-bein-calendar
@@ -2882,7 +2882,7 @@ BEGIN:VEVENT
 UID:pl-espn-401878672@sports-us-bein-calendar
 DTSTART:20270508T140000Z
 DTEND:20270508T160000Z
-SUMMARY:⚽ Premier League : AFC Bournemouth [#10] - Manchester United [#20
+SUMMARY:⚽ Premier League : AFC Bournemouth [#11] - Manchester United [#20
  ]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Vitality Stadium\, Bournemouth
@@ -2893,9 +2893,9 @@ X-PL-HOME:AFC Bournemouth
 X-PL-AWAY:Manchester United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:27
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879081@sports-us-bein-calendar
@@ -2991,7 +2991,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879078@sports-us-bein-calendar
 DTSTART:20270515T140000Z
 DTEND:20270515T160000Z
-SUMMARY:⚽ Premier League : Chelsea [#9] - Everton [#14]
+SUMMARY:⚽ Premier League : Chelsea [#10] - Everton [#14]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879078
@@ -3001,9 +3001,9 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Everton
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:27
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879079@sports-us-bein-calendar
@@ -3064,7 +3064,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879067@sports-us-bein-calendar
 DTSTART:20270523T140000Z
 DTEND:20270523T160000Z
-SUMMARY:⚽ Premier League : Manchester City [#2] - Aston Villa [#11]
+SUMMARY:⚽ Premier League : Manchester City [#2] - Aston Villa [#7]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Etihad Stadium\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879067
@@ -3074,9 +3074,9 @@ X-PL-HOME:Manchester City
 X-PL-AWAY:Aston Villa
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:27
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879070@sports-us-bein-calendar
@@ -3100,7 +3100,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879072@sports-us-bein-calendar
 DTSTART:20270523T140000Z
 DTEND:20270523T160000Z
-SUMMARY:⚽ Premier League : AFC Bournemouth [#10] - Chelsea [#9]
+SUMMARY:⚽ Premier League : AFC Bournemouth [#11] - Chelsea [#10]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Vitality Stadium\, Bournemouth
 URL:https://www.espn.com/soccer/match/_/gameId/401879072
@@ -3110,9 +3110,9 @@ X-PL-HOME:AFC Bournemouth
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:30
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:31
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878658@sports-us-bein-calendar
@@ -3172,7 +3172,7 @@ BEGIN:VEVENT
 UID:pl-espn-401879059@sports-us-bein-calendar
 DTSTART:20270530T150000Z
 DTEND:20270530T170000Z
-SUMMARY:⚽ Premier League : Liverpool [#4] - AFC Bournemouth [#10]
+SUMMARY:⚽ Premier League : Liverpool [#4] - AFC Bournemouth [#11]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Anfield\, Liverpool
 URL:https://www.espn.com/soccer/match/_/gameId/401879059
@@ -3182,15 +3182,15 @@ X-PL-HOME:Liverpool
 X-PL-AWAY:AFC Bournemouth
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:29
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879063@sports-us-bein-calendar
 DTSTART:20270530T150000Z
 DTEND:20270530T170000Z
-SUMMARY:⚽ Premier League : Chelsea [#9] - Brentford [#6]
+SUMMARY:⚽ Premier League : Chelsea [#10] - Brentford [#6]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879063
@@ -3200,15 +3200,15 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Brentford
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:27
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:28
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879064@sports-us-bein-calendar
 DTSTART:20270530T150000Z
 DTEND:20270530T170000Z
-SUMMARY:⚽ Premier League : Aston Villa [#11] - Tottenham Hotspur [#12]
+SUMMARY:⚽ Premier League : Aston Villa [#7] - Tottenham Hotspur [#12]
 DESCRIPTION:CANAL+ (chaîne à confirmer)
 LOCATION:Villa Park\, Birmingham — Aston Villa
 URL:https://www.espn.com/soccer/match/_/gameId/401879064
@@ -3218,8 +3218,8 @@ X-PL-HOME:Aston Villa
 X-PL-AWAY:Tottenham Hotspur
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:34
+DTSTAMP:20261222T005820Z
+LAST-MODIFIED:20261222T005820Z
+SEQUENCE:35
 END:VEVENT
 END:VCALENDAR
