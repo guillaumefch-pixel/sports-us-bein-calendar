@@ -1338,7 +1338,7 @@ DTSTART:20270102T123000Z
 DTEND:20270102T143000Z
 SUMMARY:⚽ Premier League : Brighton & Hove Albion [#3] - Manchester Unite
  d [#20]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+
 LOCATION:American Express Stadium\, Falmer — Brighton & Hove Albion
 URL:https://www.espn.com/soccer/match/_/gameId/401878728
 STATUS:CONFIRMED
@@ -1347,9 +1347,9 @@ X-PL-HOME:Brighton & Hove Albion
 X-PL-AWAY:Manchester United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:25
+DTSTAMP:20261223T141425Z
+LAST-MODIFIED:20261223T141425Z
+SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879181@sports-us-bein-calendar
@@ -1374,7 +1374,7 @@ UID:pl-espn-401879185@sports-us-bein-calendar
 DTSTART:20270102T150000Z
 DTEND:20270102T170000Z
 SUMMARY:⚽ Premier League : Arsenal [#1] - Ipswich Town [#19]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ SPORT 360
 LOCATION:Emirates Stadium\, Londres — Arsenal
 URL:https://www.espn.com/soccer/match/_/gameId/401879185
 STATUS:CONFIRMED
@@ -1383,9 +1383,9 @@ X-PL-HOME:Arsenal
 X-PL-AWAY:Ipswich Town
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:21
+DTSTAMP:20261223T141425Z
+LAST-MODIFIED:20261223T141425Z
+SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879183@sports-us-bein-calendar
