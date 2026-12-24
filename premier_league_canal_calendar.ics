@@ -1392,7 +1392,7 @@ UID:pl-espn-401879183@sports-us-bein-calendar
 DTSTART:20270103T140000Z
 DTEND:20270103T160000Z
 SUMMARY:⚽ Premier League : Chelsea [#10] - Newcastle United [#8]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Stamford Bridge\, Londres — Chelsea
 URL:https://www.espn.com/soccer/match/_/gameId/401879183
 STATUS:CONFIRMED
@@ -1401,9 +1401,9 @@ X-PL-HOME:Chelsea
 X-PL-AWAY:Newcastle United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261222T005820Z
-LAST-MODIFIED:20261222T005820Z
-SEQUENCE:30
+DTSTAMP:20261224T191013Z
+LAST-MODIFIED:20261224T191013Z
+SEQUENCE:31
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879180@sports-us-bein-calendar
@@ -1411,7 +1411,7 @@ DTSTART:20270103T163000Z
 DTEND:20270103T183000Z
 SUMMARY:🔥 ⚽ Premier League : Manchester City [#2] - Tottenham Hotspur 
  [#12]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+
 LOCATION:Etihad Stadium\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879180
 STATUS:CONFIRMED
@@ -1420,9 +1420,9 @@ X-PL-HOME:Manchester City
 X-PL-AWAY:Tottenham Hotspur
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261213T220837Z
-LAST-MODIFIED:20261213T220837Z
-SEQUENCE:26
+DTSTAMP:20261224T191013Z
+LAST-MODIFIED:20261224T191013Z
+SEQUENCE:27
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879177@sports-us-bein-calendar
