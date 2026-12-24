@@ -1677,6 +1677,49 @@ LAST-MODIFIED:20260831T203157Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:nfl-20270103-carolina-panthers-seattle-seahawks@sports-us-bein-calendar
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:🏈 NFL : Carolina Panthers [8W/6L] - Seattle Seahawks [9W/5L]
+DESCRIPTION:beIN SPORTS 1
+LOCATION:Bank of America Stadium\, Charlotte — Carolina Panthers
+URL:https://tv-sports.fr/carolina-panthers-seattle-seahawks-tv-x1186765
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTAMP:20261224T140307Z
+LAST-MODIFIED:20261224T140307Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-chicago-bears-detroit-lions@sports-us-bein-calendar
+DTSTART:20270103T213000Z
+DTEND:20270104T003000Z
+SUMMARY:🏈 NFL : Chicago Bears [11W/3L] - Detroit Lions [11W/3L]
+DESCRIPTION:beIN SPORTS 1
+LOCATION:Soldier Field\, Chicago
+URL:https://tv-sports.fr/chicago-bears-detroit-lions-tv-x1186766
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTAMP:20261224T140307Z
+LAST-MODIFIED:20261224T140307Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270104-denver-broncos-new-england-patriots@sports-us-bein-calenda
+ r
+DTSTART:20270104T011500Z
+DTEND:20270104T041500Z
+SUMMARY:🏈 NFL : New England Patriots [8W/6L] - Denver Broncos [11W/3L]
+DESCRIPTION:beIN SPORTS 1
+LOCATION:Gillette Stadium\, Foxborough — New England Patriots
+URL:https://tv-sports.fr/new-england-patriots-denver-broncos-tv-x1186767
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTAMP:20261224T140307Z
+LAST-MODIFIED:20261224T140307Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:nfl-20270104-philadelphia-eagles-san-francisco-49ers@sports-us-bein-cal
  endar
 DTSTART:20270104T012000Z
