@@ -1356,7 +1356,7 @@ UID:pl-espn-401879181@sports-us-bein-calendar
 DTSTART:20270102T150000Z
 DTEND:20270102T170000Z
 SUMMARY:⚽ Premier League : Liverpool [#4] - Coventry City [#15]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ LIVE 8
 LOCATION:Anfield\, Liverpool
 URL:https://www.espn.com/soccer/match/_/gameId/401879181
 STATUS:CONFIRMED
@@ -1365,9 +1365,9 @@ X-PL-HOME:Liverpool
 X-PL-AWAY:Coventry City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:29
+DTSTAMP:20261225T065222Z
+LAST-MODIFIED:20261225T065222Z
+SEQUENCE:30
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879185@sports-us-bein-calendar
