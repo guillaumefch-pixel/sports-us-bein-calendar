@@ -1429,7 +1429,7 @@ UID:pl-espn-401879177@sports-us-bein-calendar
 DTSTART:20270105T193000Z
 DTEND:20270105T213000Z
 SUMMARY:⚽ Premier League : Arsenal [#1] - Brentford [#6]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ SPORT 360
 LOCATION:Emirates Stadium\, Londres — Arsenal
 URL:https://www.espn.com/soccer/match/_/gameId/401879177
 STATUS:CONFIRMED
@@ -1438,16 +1438,16 @@ X-PL-HOME:Arsenal
 X-PL-AWAY:Brentford
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261219T213754Z
-LAST-MODIFIED:20261219T213754Z
-SEQUENCE:23
+DTSTAMP:20261226T063203Z
+LAST-MODIFIED:20261226T063203Z
+SEQUENCE:24
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878727@sports-us-bein-calendar
 DTSTART:20270105T201500Z
 DTEND:20270105T221500Z
 SUMMARY:⚽ Premier League : Sunderland [#16] - Liverpool [#4]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ LIVE 3
 LOCATION:Stadium of Light\, Sunderland
 URL:https://www.espn.com/soccer/match/_/gameId/401878727
 STATUS:CONFIRMED
@@ -1456,9 +1456,9 @@ X-PL-HOME:Sunderland
 X-PL-AWAY:Liverpool
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261220T215244Z
-LAST-MODIFIED:20261220T215244Z
-SEQUENCE:24
+DTSTAMP:20261226T063203Z
+LAST-MODIFIED:20261226T063203Z
+SEQUENCE:25
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879173@sports-us-bein-calendar
