@@ -4547,15 +4547,16 @@ UID:nfl-20270101-baltimore-ravens-cincinnati-bengals@sports-us-bein-calenda
  r
 DTSTART:20270101T011500Z
 DTEND:20270101T051500Z
-SUMMARY:🏈 NFL : Cincinnati Bengals [9W/5L] - Baltimore Ravens [4W/9L/1T]
+SUMMARY:🏈 NFL : Cincinnati Bengals [10W/5L] - Baltimore Ravens [4W/9L/1T
+ ]
 DESCRIPTION:beIN SPORTS 1
 LOCATION:Paycor Stadium\, Cincinnati
 URL:https://beinregie.beinsports.com/nfl-bein-sports-2026/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261221T054745Z
-LAST-MODIFIED:20261221T054745Z
-SEQUENCE:22
+DTSTAMP:20261227T055253Z
+LAST-MODIFIED:20261227T055253Z
+SEQUENCE:23
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-redzone-20270103@sports-us-bein-calendar
