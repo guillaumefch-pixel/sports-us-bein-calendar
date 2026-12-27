@@ -1465,7 +1465,7 @@ UID:pl-espn-401879173@sports-us-bein-calendar
 DTSTART:20270106T193000Z
 DTEND:20270106T213000Z
 SUMMARY:⚽ Premier League : Fulham [#17] - Tottenham Hotspur [#11]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ LIVE 4
 LOCATION:Craven Cottage\, Londres — Fulham
 URL:https://www.espn.com/soccer/match/_/gameId/401879173
 STATUS:CONFIRMED
@@ -1474,16 +1474,16 @@ X-PL-HOME:Fulham
 X-PL-AWAY:Tottenham Hotspur
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261226T221952Z
-LAST-MODIFIED:20261226T221952Z
-SEQUENCE:31
+DTSTAMP:20261227T062345Z
+LAST-MODIFIED:20261227T062345Z
+SEQUENCE:32
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879175@sports-us-bein-calendar
 DTSTART:20270106T193000Z
 DTEND:20270106T213000Z
 SUMMARY:⚽ Premier League : Crystal Palace [#19] - Chelsea [#10]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ SPORT 360
 LOCATION:Selhurst Park\, Londres — Crystal Palace
 URL:https://www.espn.com/soccer/match/_/gameId/401879175
 STATUS:CONFIRMED
@@ -1492,16 +1492,16 @@ X-PL-HOME:Crystal Palace
 X-PL-AWAY:Chelsea
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261226T221952Z
-LAST-MODIFIED:20261226T221952Z
-SEQUENCE:28
+DTSTAMP:20261227T062345Z
+LAST-MODIFIED:20261227T062345Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879171@sports-us-bein-calendar
 DTSTART:20270106T201500Z
 DTEND:20270106T221500Z
 SUMMARY:⚽ Premier League : Leeds United [#6] - Manchester City [#2]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Elland Road\, Leeds
 URL:https://www.espn.com/soccer/match/_/gameId/401879171
 STATUS:CONFIRMED
@@ -1510,9 +1510,9 @@ X-PL-HOME:Leeds United
 X-PL-AWAY:Manchester City
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261226T221952Z
-LAST-MODIFIED:20261226T221952Z
-SEQUENCE:28
+DTSTAMP:20261227T062345Z
+LAST-MODIFIED:20261227T062345Z
+SEQUENCE:29
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401879170@sports-us-bein-calendar
