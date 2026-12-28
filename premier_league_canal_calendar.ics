@@ -1520,7 +1520,7 @@ DTSTART:20270107T200000Z
 DTEND:20270107T220000Z
 SUMMARY:⚽ Premier League : Manchester United [#17] - Newcastle United [#1
  0]
-DESCRIPTION:CANAL+ (chaîne à confirmer)
+DESCRIPTION:CANAL+ FOOT
 LOCATION:Old Trafford\, Manchester
 URL:https://www.espn.com/soccer/match/_/gameId/401879170
 STATUS:CONFIRMED
@@ -1529,9 +1529,9 @@ X-PL-HOME:Manchester United
 X-PL-AWAY:Newcastle United
 X-PL-RIGHTS:https://www.canalplusgroup.com/fr/press/renouvellement-de-la-pr
  emier-league-jusqu-en-2028
-DTSTAMP:20261227T223649Z
-LAST-MODIFIED:20261227T223649Z
-SEQUENCE:33
+DTSTAMP:20261228T071751Z
+LAST-MODIFIED:20261228T071751Z
+SEQUENCE:34
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-espn-401878722@sports-us-bein-calendar
