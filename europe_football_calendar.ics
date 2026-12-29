@@ -1439,6 +1439,24 @@ LAST-MODIFIED:20261220T215527Z
 SEQUENCE:22
 END:VEVENT
 BEGIN:VEVENT
+UID:europe-esp.1-401882736@sports-us-bein-calendar
+DTSTART:20270116T151500Z
+DTEND:20270116T171500Z
+SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Real Sociedad [#8]
+DESCRIPTION:Disney+
+LOCATION:Riyadh Air Metropolitano\, Madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882736
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-EU-LEAGUE:esp.1
+X-EU-RANKS:{"atletico madrid": "#3"\, "real sociedad": "#8"}
+X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
+ -laliga-ea-sports-en-francia
+DTSTAMP:20261229T202846Z
+LAST-MODIFIED:20261229T202846Z
+SEQUENCE:22
+END:VEVENT
+BEGIN:VEVENT
 UID:europe-ger.1-401884669@sports-us-bein-calendar
 DTSTART:20270116T173000Z
 DTEND:20270116T193000Z
@@ -1458,60 +1476,39 @@ SEQUENCE:26
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882730@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:⚽ La Liga : Málaga [#20] - Real Madrid [#2] — horaire à confi
- rmer
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
+SUMMARY:⚽ La Liga : Málaga [#20] - Real Madrid [#2]
 DESCRIPTION:Disney+
 LOCATION:La Rosaleda\, Malaga
 URL:https://www.espn.com/soccer/match/_/gameId/401882730
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
 X-EU-RANKS:{"malaga": "#20"\, "real madrid": "#2"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261203T081616Z
-LAST-MODIFIED:20261203T081616Z
-SEQUENCE:12
+DTSTAMP:20261229T202846Z
+LAST-MODIFIED:20261229T202846Z
+SEQUENCE:13
 END:VEVENT
 BEGIN:VEVENT
 UID:europe-esp.1-401882733@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:⚽ La Liga : FC Barcelone [#1] - Elche [#19] — horaire à confir
- mer
+DTSTART:20270117T151500Z
+DTEND:20270117T171500Z
+SUMMARY:⚽ La Liga : FC Barcelone [#1] - Elche [#19]
 DESCRIPTION:Disney+
 LOCATION:Spotify Camp Nou\, Barcelone
 URL:https://www.espn.com/soccer/match/_/gameId/401882733
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-EU-LEAGUE:esp.1
 X-EU-RANKS:{"barcelona": "#1"\, "elche": "#19"}
 X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
  -laliga-ea-sports-en-francia
-DTSTAMP:20261121T194716Z
-LAST-MODIFIED:20261121T194716Z
-SEQUENCE:15
-END:VEVENT
-BEGIN:VEVENT
-UID:europe-esp.1-401882736@sports-us-bein-calendar
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:⚽ La Liga : Atlético de Madrid [#3] - Real Sociedad [#8] — hor
- aire à confirmer
-DESCRIPTION:Disney+
-LOCATION:Riyadh Air Metropolitano\, Madrid
-URL:https://www.espn.com/soccer/match/_/gameId/401882736
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-X-EU-LEAGUE:esp.1
-X-EU-RANKS:{"atletico madrid": "#3"\, "real sociedad": "#8"}
-X-EU-RIGHTS:https://www.laliga.com/noticias/disney-y-dazn-nuevos-hogares-de
- -laliga-ea-sports-en-francia
-DTSTAMP:20261222T005947Z
-LAST-MODIFIED:20261222T005947Z
-SEQUENCE:21
+DTSTAMP:20261229T202846Z
+LAST-MODIFIED:20261229T202846Z
+SEQUENCE:16
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-slot-20270119T174500Z@sports-us-bein-calendar
