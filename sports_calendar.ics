@@ -4589,15 +4589,15 @@ BEGIN:VEVENT
 UID:nfl-20270103-chicago-bears-detroit-lions@sports-us-bein-calendar
 DTSTART:20270103T213000Z
 DTEND:20270104T003000Z
-SUMMARY:🏈 NFL : Chicago Bears [12W/3L] - Detroit Lions [11W/3L]
+SUMMARY:🏈 NFL : Chicago Bears [12W/3L] - Detroit Lions [12W/3L]
 DESCRIPTION:beIN SPORTS 1
 LOCATION:Soldier Field\, Chicago
 URL:https://tv-sports.fr/chicago-bears-detroit-lions-tv-x1186766
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-DTSTAMP:20261225T225945Z
-LAST-MODIFIED:20261225T225945Z
-SEQUENCE:1
+DTSTAMP:20261229T071550Z
+LAST-MODIFIED:20261229T071550Z
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20270104-denver-broncos-new-england-patriots@sports-us-bein-calenda
