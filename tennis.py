@@ -11,6 +11,7 @@ import logging
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 import premier_league as cal
@@ -53,23 +54,51 @@ class Match:
 
 
 def rankings(data, tour, now):
-    polls = [p for p in data.get('rankings', []) if p.get('type') == tour]
+    # L'endpoint site.api /rankings peut répondre 200 avec rankings=[].
+    # Le flux ESPN Core expose alors le classement hebdomadaire sous
+    # leagues/{tour}/rankings -> items[0].$ref.
+    if 'ranks' in data and 'lastUpdated' in data:
+        polls = [data]
+    else:
+        polls = [p for p in data.get('rankings', []) if p.get('type') == tour]
     if len(polls) != 1:
         raise ValueError('Classement mondial '+tour+' absent ou ambigu')
     poll = polls[0]
-    updated = cal.instant(poll['update'])
-    if updated > now + timedelta(days=1) or now - updated > timedelta(days=21):
-        raise ValueError('Classement '+tour+' périmé : '+poll['update'])
+    updated_text = poll.get('update') or poll.get('lastUpdated')
+    if not updated_text:
+        raise ValueError('Date du classement '+tour+' absente')
+    updated = cal.instant(updated_text)
+    if updated > now + timedelta(days=1) or now - updated > timedelta(days=35):
+        raise ValueError('Classement '+tour+' périmé : '+updated_text)
     result = {}
     for row in poll['ranks']:
-        aid = str(row['athlete']['id'])
+        athlete = row.get('athlete', {})
+        aid = str(athlete.get('id', '') or urlparse(athlete.get('$ref', '')).path.rstrip('/').split('/')[-1])
         rank = int(row['current'])
-        if aid in result or rank <= 0:
+        if not aid.isdigit() or aid in result or rank <= 0:
             raise ValueError('Classement invalide')
         result[aid] = rank
     if len(result) < 100 or sorted(result.values())[:5] != [1, 2, 3, 4, 5]:
         raise ValueError('Classement tronqué ou Top 5 incomplet')
     return result
+
+
+def load_rankings(tour, now):
+    """Lit d'abord l'API site ESPN puis le classement ESPN Core équivalent."""
+    errors = []
+    for url in (BASE+tour+'/rankings',
+                f'https://sports.core.api.espn.com/v2/sports/tennis/leagues/{tour}/rankings?limit=100'):
+        try:
+            data = json.loads(cal.fetch(url))
+            if 'ranks' not in data:
+                refs = data.get('items', [])
+                if len(refs) != 1 or not refs[0].get('$ref'):
+                    raise ValueError('Référence au classement ESPN Core absente ou ambiguë')
+                data = json.loads(cal.fetch(refs[0]['$ref'].replace('http://', 'https://', 1)))
+            return rankings(data, tour, now)
+        except Exception as exc:
+            errors.append(str(exc))
+    raise ValueError('Classement '+tour+' indisponible via ESPN site et Core : '+' ; '.join(errors))
 
 
 def parse_schedule(data, tour):
@@ -213,7 +242,7 @@ def run(output):
     successful = 0
     for tour in ('atp', 'wta'):
         try:
-            table = rankings(json.loads(cal.fetch(BASE+tour+'/rankings')), tour, now)
+            table = load_rankings(tour, now)
             # Chaque réponse expose tout le tableau des tournois rencontrés.
             # Les dates successives couvrent aussi un tournoi débutant bientôt.
             snapshots = {}

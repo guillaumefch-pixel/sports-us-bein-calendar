@@ -43,6 +43,20 @@ class TennisTests(unittest.TestCase):
         with self.assertRaises(ValueError):t.rankings(d,'atp',NOW+timedelta(days=40))
         d['rankings'][0]['ranks']=d['rankings'][0]['ranks'][:4]
         with self.assertRaises(ValueError):t.rankings(d,'atp',NOW)
+    def test_core_rankings_reference_format(self):
+        core={'lastUpdated':'2026-09-09T08:00Z','ranks':[
+            {'current':rank,'athlete':{'$ref':f'http://sports.core.api.espn.com/v2/sports/tennis/athletes/{1000+rank}?lang=en'}}
+            for rank in range(1,101)]}
+        result=t.rankings(core,'atp',NOW)
+        self.assertEqual(len(result),100)
+        self.assertEqual(result['1001'],1)
+    def test_site_rankings_empty_falls_back_to_core(self):
+        collection={'items':[{'$ref':'http://sports.core.api.espn.com/v2/sports/tennis/leagues/atp/seasons/2026/types/2/weeks/36/rankings/1'}]}
+        core={'lastUpdated':'2026-09-09T08:00Z','ranks':[
+            {'current':rank,'athlete':{'$ref':f'http://sports.core.api.espn.com/v2/sports/tennis/athletes/{1000+rank}'}}
+            for rank in range(1,101)]}
+        with patch.object(t.cal,'fetch',side_effect=[json.dumps({'rankings':[]}),json.dumps(collection),json.dumps(core)]):
+            self.assertEqual(t.load_rankings('atp',NOW)['1001'],1)
     def test_unknown_time_then_confirmed_uid_stable(self):
         e=t.make_event(replace(self.m,known=False),self.r,NOW)
         self.assertTrue(any(x.startswith('DTSTART;VALUE=DATE:') for x in e))
